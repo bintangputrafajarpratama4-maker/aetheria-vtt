@@ -1,0 +1,27 @@
+{
+  "name": "dnd-vtt-v2",
+  "version": "2.0.0",
+  "description": "Aetheria VTT 2.0 — Clean Modular React + Vite + Node.js Hybrid JRPG x D&D Virtual Tabletop",
+  "main": "server/index.js",
+  "scripts": {
+    "dev:server": "node server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.23.1",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "socket.io-client": "^4.7.5",
+    "vite": "^5.4.8"
+  }
+}

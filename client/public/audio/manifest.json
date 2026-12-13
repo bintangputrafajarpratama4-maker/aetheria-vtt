@@ -1,0 +1,98 @@
+{
+  "bgm": {
+    "town": "/audio/bgm/town.ogg",
+    "dungeon": "/audio/bgm/dungeon.ogg",
+    "boss": "/audio/bgm/boss.ogg",
+    "victory": "/audio/bgm/victory.ogg",
+    "battle": "/audio/bgm/battle.mp3"
+  },
+  "sfx": {
+    "magic": "/audio/sfx/magic.ogg",
+    "coins": "/audio/sfx/coins.wav",
+    "thunder": "/audio/sfx/thunder.ogg",
+    "explosion": "/audio/sfx/explosion.wav",
+    "dragon": "/audio/sfx/dragon.ogg",
+    "evil_laugh": "/audio/sfx/evil_laugh.ogg",
+    "sword": "/audio/sfx/sword.wav",
+    "hit": "/audio/sfx/hit.mp3",
+    "door": "/audio/sfx/door.ogg",
+    "anvil": "/audio/sfx/anvil.ogg"
+  },
+  "credits": [
+    {
+      "key": "town",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/peaceful-town"
+    },
+    {
+      "key": "dungeon",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/dark-cavern-ambient"
+    },
+    {
+      "key": "boss",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/boss-battle-theme"
+    },
+    {
+      "key": "victory",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/just-a-random-fanfare"
+    },
+    {
+      "key": "bgm:battle",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/battle-theme-a"
+    },
+    {
+      "key": "sfx:magic",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/earth-element-magic-spell"
+    },
+    {
+      "key": "sfx:coins",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/sack-of-gold"
+    },
+    {
+      "key": "sfx:thunder",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/rain-long-thunder"
+    },
+    {
+      "key": "sfx:explosion",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/explosion-0"
+    },
+    {
+      "key": "sfx:dragon",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/big-scary-troll-sounds"
+    },
+    {
+      "key": "sfx:evil_laugh",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/sinister-laugh"
+    },
+    {
+      "key": "sfx:sword",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/machete-vs-spatula"
+    },
+    {
+      "key": "sfx:hit",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/skill-hit"
+    },
+    {
+      "key": "sfx:door",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/iron-door"
+    },
+    {
+      "key": "sfx:anvil",
+      "license": "CC0",
+      "source": "https://opengameart.org/content/hammer-on-anvil"
+    }
+  ]
+}

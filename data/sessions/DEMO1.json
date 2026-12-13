@@ -1,0 +1,3906 @@
+{
+  "code": "DEMO1",
+  "dmName": "DM",
+  "dmSocketId": null,
+  "createdAt": 1797135919362,
+  "rules": {
+    "sheetLocked": false,
+    "skillApproval": false,
+    "maxSummons": 2
+  },
+  "players": {
+    "p_kurobane": {
+      "id": "p_kurobane",
+      "name": "Kurobane",
+      "socketId": null,
+      "sheet": {
+        "nama_karakter": "Kurobane",
+        "kelas": "Fire Knight",
+        "kelas_id": "cls_mxlcbq4j_xj3hi",
+        "ras": "Oni-Kin (Half-Demon)",
+        "lv": 5,
+        "exp": 7200,
+        "kelas_exp": 500,
+        "element": "fire",
+        "portrait": "",
+        "ability": {
+          "str": {
+            "score": 16
+          },
+          "dex": {
+            "score": 14
+          },
+          "con": {
+            "score": 14
+          },
+          "int": {
+            "score": 14
+          },
+          "wis": {
+            "score": 14
+          },
+          "cha": {
+            "score": 12
+          }
+        },
+        "max_hp": 45,
+        "current_hp": 65,
+        "mp_max": 25,
+        "mp_current": 51,
+        "sp_max": 20,
+        "sp_current": 34,
+        "ac": 11,
+        "initiative": "",
+        "gold": 250,
+        "weapons": [
+          {
+            "id": "wp_muramasa",
+            "nama": "Muramasa, Cursed Katana",
+            "atk_bonus": 2,
+            "damage": "1d10+3",
+            "element": "fire",
+            "rune": "ruby_fire",
+            "desc": "Katana terkutuk berbalut api hitam."
+          },
+          {
+            "id": "wp_wakizashi",
+            "nama": "Frostbite Wakizashi",
+            "atk_bonus": 3,
+            "damage": "1d8+2",
+            "element": "ice",
+            "desc": "Pedang pendek es — memicu reaksi Melt / Freeze."
+          },
+          {
+            "id": "wp_kusari",
+            "nama": "Thunder Kusarigama",
+            "atk_bonus": 1,
+            "damage": "1d8+2",
+            "element": "lightning",
+            "desc": "Sabit rantai petir — memicu Overload Stun."
+          }
+        ],
+        "gears": [
+          {
+            "key": "helmet",
+            "label": "Helmet",
+            "item": "Oni Shadow Mask",
+            "stat": "ac",
+            "amount": 1,
+            "equipped": true
+          },
+          {
+            "key": "armor",
+            "label": "Armor",
+            "item": "Kurogane Haori Coat",
+            "stat": "ac",
+            "amount": 2,
+            "equipped": true
+          },
+          {
+            "key": "gloves",
+            "label": "Gloves",
+            "item": "Crimson Gauntlets",
+            "stat": "atk",
+            "amount": 3,
+            "equipped": true
+          },
+          {
+            "key": "boots",
+            "label": "Boots",
+            "item": "Windstep Tabi",
+            "stat": "sp_max",
+            "amount": 5,
+            "equipped": true
+          },
+          {
+            "key": "acc1",
+            "label": "Accessory I",
+            "item": "Blood Ruby Ring",
+            "stat": "hp_max",
+            "amount": 10,
+            "equipped": true
+          },
+          {
+            "key": "acc2",
+            "label": "Accessory II",
+            "item": "Aether Crystal Charm",
+            "stat": "mp_max",
+            "amount": 10,
+            "equipped": true
+          }
+        ],
+        "skills": [
+          {
+            "id": "sk_flame_cleave",
+            "nama": "Flame Cleave",
+            "cat": "active",
+            "action": "damage",
+            "targetScope": "all_enemies",
+            "formula": "2d6+3",
+            "mp_cost": 5,
+            "sp_cost": 0,
+            "cooldown": 2,
+            "element": "fire",
+            "effectType": "dot",
+            "effectFormula": "1d6",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "Tebasan api AoE ke semua musuh + Burn (DoT) 2 ronde."
+          },
+          {
+            "id": "sk_vampiric",
+            "nama": "Vampiric Slash",
+            "cat": "active",
+            "action": "lifesteal",
+            "targetScope": "single",
+            "formula": "2d8+3",
+            "mp_cost": 5,
+            "sp_cost": 0,
+            "cooldown": 1,
+            "element": "dark",
+            "effectType": "",
+            "effectFormula": "",
+            "effectRounds": 0,
+            "approved": true,
+            "desc": "Serang & sedot 50% damage menjadi HP!"
+          },
+          {
+            "id": "sk_time_bomb",
+            "nama": "Chrono Time Bomb",
+            "cat": "active",
+            "action": "debuff",
+            "targetScope": "single",
+            "formula": "4d8+6",
+            "mp_cost": 6,
+            "sp_cost": 0,
+            "cooldown": 3,
+            "element": "lightning",
+            "effectType": "time_bomb",
+            "effectFormula": "4d8+6",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "⏳ Tanam bom waktu di musuh — meledak otomatis setelah 2 ronde!"
+          },
+          {
+            "id": "sk_rewind",
+            "nama": "Chronoshift Rewind",
+            "cat": "active",
+            "action": "rewind",
+            "targetScope": "single",
+            "formula": "1d6+2",
+            "mp_cost": 6,
+            "sp_cost": 0,
+            "cooldown": 3,
+            "element": "light",
+            "effectType": "",
+            "effectFormula": "",
+            "effectRounds": 0,
+            "approved": true,
+            "desc": "⏪ Putar balik waktu: pulihkan HP ke kondisi sebelum kena serangan terakhir + hapus debuff!"
+          },
+          {
+            "id": "sk_blood_pact",
+            "nama": "Blood Pact",
+            "cat": "active",
+            "action": "blood_sacrifice",
+            "targetScope": "single",
+            "formula": "3d8+4",
+            "mp_cost": 0,
+            "sp_cost": 4,
+            "cooldown": 2,
+            "element": "dark",
+            "effectType": "",
+            "effectFormula": "",
+            "effectRounds": 0,
+            "approved": true,
+            "desc": "🩸 Korb. 25% HP sendiri demi damage ×1.8 & +6 SP!"
+          },
+          {
+            "id": "sk_gamble",
+            "nama": "Jackpot Roulette",
+            "cat": "active",
+            "action": "gamble",
+            "targetScope": "single",
+            "formula": "2d8+4",
+            "mp_cost": 3,
+            "sp_cost": 0,
+            "cooldown": 1,
+            "element": "",
+            "effectType": "",
+            "effectFormula": "",
+            "effectRounds": 0,
+            "approved": true,
+            "desc": "🎰 Roll 1d6 takdir: 4-5 = ×1.8 DMG, 6 = JACKPOT ×2.8 + Reset semua CD!"
+          },
+          {
+            "id": "sk_decoy",
+            "nama": "Phantom Decoy",
+            "cat": "active",
+            "action": "buff",
+            "targetScope": "single",
+            "formula": "1d10+3",
+            "mp_cost": 4,
+            "sp_cost": 0,
+            "cooldown": 2,
+            "element": "dark",
+            "effectType": "evade",
+            "effectFormula": "1d10+3",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "👻 Hindari serangan berikutnya (0 DMG) & klon meledak balik!"
+          },
+          {
+            "id": "sk_detonate",
+            "nama": "Plague Detonate",
+            "cat": "active",
+            "action": "detonate_dots",
+            "targetScope": "single",
+            "formula": "2d6+3",
+            "mp_cost": 5,
+            "sp_cost": 0,
+            "cooldown": 2,
+            "element": "dark",
+            "effectType": "",
+            "effectFormula": "",
+            "effectRounds": 0,
+            "approved": true,
+            "desc": "⚗️ Ledakkan seluruh stack DoT/Time Bomb/Debuff di musuh jadi damage instan!"
+          },
+          {
+            "id": "sk_coin",
+            "nama": "Coin Barrage",
+            "cat": "active",
+            "action": "coin_barrage",
+            "targetScope": "single",
+            "formula": "25",
+            "mp_cost": 0,
+            "sp_cost": 2,
+            "cooldown": 1,
+            "element": "",
+            "effectType": "",
+            "effectFormula": "",
+            "effectRounds": 0,
+            "approved": true,
+            "desc": "🪙 Lempar 25 Gold dari tas → True Damage tembus DEF & Shield!"
+          },
+          {
+            "id": "sk_devour",
+            "nama": "Void Devour",
+            "cat": "active",
+            "action": "steal_buffs",
+            "targetScope": "single",
+            "formula": "1d8+2",
+            "mp_cost": 6,
+            "sp_cost": 0,
+            "cooldown": 3,
+            "element": "dark",
+            "effectType": "",
+            "effectFormula": "",
+            "effectRounds": 0,
+            "approved": true,
+            "desc": "🌌 Curi Shield & seluruh Buff musuh lalu pindahkan ke dirimu!"
+          },
+          {
+            "id": "sk_pierce",
+            "nama": "Piercing Thrust",
+            "cat": "active",
+            "action": "pierce_strike",
+            "targetScope": "single",
+            "formula": "3d8+4",
+            "mp_cost": 0,
+            "sp_cost": 5,
+            "cooldown": 2,
+            "element": "",
+            "effectType": "",
+            "effectFormula": "",
+            "effectRounds": 0,
+            "approved": true,
+            "desc": "🔱 Tusukan pasti kena menembus Evade, Invincible, Phase, Shield & DEF!"
+          },
+          {
+            "id": "sk_renew",
+            "nama": "Renewing Light",
+            "cat": "active",
+            "action": "buff",
+            "targetScope": "single",
+            "formula": "1d6+3",
+            "mp_cost": 4,
+            "sp_cost": 0,
+            "cooldown": 2,
+            "element": "light",
+            "effectType": "hot",
+            "effectFormula": "1d6+3",
+            "effectRounds": 3,
+            "approved": true,
+            "desc": "Heal Over Time (HoT): pulihkan HP tiap giliran selama 3 ronde."
+          },
+          {
+            "id": "sk_aegis",
+            "nama": "Aegis Barrier",
+            "cat": "active",
+            "action": "shield",
+            "targetScope": "all_allies",
+            "formula": "2d8+6",
+            "mp_cost": 6,
+            "sp_cost": 0,
+            "cooldown": 3,
+            "element": "light",
+            "effectType": "def_up",
+            "effectFormula": "2",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "Perisai HP + DEF↑ 2 ronde untuk seluruh party!"
+          },
+          {
+            "id": "sk_counter",
+            "nama": "Counter Stance",
+            "cat": "active",
+            "action": "buff",
+            "targetScope": "single",
+            "formula": "1d10+3",
+            "mp_cost": 0,
+            "sp_cost": 4,
+            "cooldown": 2,
+            "element": "",
+            "effectType": "counter",
+            "effectFormula": "1d10+3",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "Siaga Counter: otomatis balas serang tiap dipukul!"
+          },
+          {
+            "id": "sk_reflect",
+            "nama": "Mirror Reflect",
+            "cat": "active",
+            "action": "buff",
+            "targetScope": "single",
+            "formula": "45",
+            "mp_cost": 5,
+            "sp_cost": 0,
+            "cooldown": 3,
+            "element": "light",
+            "effectType": "reflect",
+            "effectFormula": "45",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "Pantulkan 45% damage kembali ke penyerang!"
+          },
+          {
+            "id": "sk_breaker",
+            "nama": "Shield Breaker",
+            "cat": "active",
+            "action": "dispel",
+            "targetScope": "single",
+            "formula": "2d6+3",
+            "mp_cost": 0,
+            "sp_cost": 4,
+            "cooldown": 2,
+            "element": "",
+            "effectType": "",
+            "effectFormula": "",
+            "effectRounds": 0,
+            "approved": true,
+            "desc": "Hancurkan Shield musuh & hapus semua buffnya!"
+          },
+          {
+            "id": "sk_taunt",
+            "nama": "Iron Provoke",
+            "cat": "active",
+            "action": "buff",
+            "targetScope": "single",
+            "formula": "1",
+            "mp_cost": 0,
+            "sp_cost": 3,
+            "cooldown": 2,
+            "element": "",
+            "effectType": "taunt",
+            "effectFormula": "1",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "Taunt: paksa musuh AI wajib menyerang Kurobane selama 2 ronde!"
+          },
+          {
+            "id": "ps_fire_amp",
+            "nama": "Fire Amp",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "elem_amp",
+            "passiveVal": 25,
+            "element": "fire",
+            "formula": "25",
+            "mp_cost": 0,
+            "sp_cost": 0,
+            "approved": true,
+            "desc": "★ Passive: semua serangan Api mendapat +25% damage!"
+          },
+          {
+            "id": "ps_guts",
+            "nama": "Endure (Guts)",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "guts",
+            "passiveVal": 1,
+            "element": "",
+            "formula": "1",
+            "mp_cost": 0,
+            "sp_cost": 0,
+            "approved": true,
+            "desc": "★ Passive: 1× per battle selamat dari serangan fatal dengan 1 HP!"
+          },
+          {
+            "id": "ps_siphon",
+            "nama": "Arcane Siphon",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "mp_siphon",
+            "passiveVal": 2,
+            "element": "",
+            "formula": "2",
+            "mp_cost": 0,
+            "sp_cost": 0,
+            "approved": true,
+            "desc": "★ Passive: tiap serangan kena memulihkan +2 MP otomatis!"
+          },
+          {
+            "id": "ps_divinity",
+            "nama": "Divinity",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "divinity",
+            "passiveVal": 5,
+            "element": "",
+            "formula": "5",
+            "mp_cost": 0,
+            "sp_cost": 0,
+            "approved": true,
+            "desc": "★ Passive: menambahkan +5 flat True Damage tembus DEF di setiap serangan!"
+          },
+          {
+            "id": "ps_dragon_core",
+            "nama": "Dragon Heart Core",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "dragon_core",
+            "passiveVal": 3,
+            "element": "",
+            "formula": "3",
+            "mp_cost": 0,
+            "sp_cost": 0,
+            "approved": true,
+            "desc": "★ Passive: tiap giliran pulih +3 MP & +3 SP + serangan elemental +15% DMG!"
+          },
+          {
+            "id": "ps_soul_barrier",
+            "nama": "Astral Soul Barrier",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "soul_barrier",
+            "passiveVal": 1,
+            "element": "",
+            "formula": "1",
+            "mp_cost": 0,
+            "sp_cost": 0,
+            "approved": true,
+            "desc": "★ Passive: 1× per battle saat HP turun di bawah 50%, otomatis Cleanse + Invincible 1 ronde!"
+          }
+        ],
+        "inventory": [
+          {
+            "id": "it_pot_hp",
+            "name": "Potion of Healing",
+            "qty": 3,
+            "type": "heal",
+            "formula": "2d6+4",
+            "desc": "Pulihkan HP instan di battle."
+          },
+          {
+            "id": "it_pot_mp",
+            "name": "Aether Mana Elixir",
+            "qty": 2,
+            "type": "mana_regen",
+            "formula": "2d6+4",
+            "desc": "Pulihkan MP di battle."
+          },
+          {
+            "id": "it_antidote",
+            "name": "Antidote Herb",
+            "qty": 2,
+            "type": "cure",
+            "formula": "",
+            "desc": "Hapus semua racun, burn, stun & debuff."
+          },
+          {
+            "id": "it_firebomb",
+            "name": "Alchemist Fire Bomb",
+            "qty": 2,
+            "type": "damage",
+            "formula": "2d8",
+            "element": "fire",
+            "desc": "Bom lempar elemen Api."
+          },
+          {
+            "id": "it_phoenix",
+            "name": "Phoenix Feather",
+            "qty": 1,
+            "type": "revive",
+            "formula": "3d6+6",
+            "desc": "Bangkitkan kawan yang tumbang."
+          },
+          {
+            "id": "mat_herb",
+            "name": "Healing Herb",
+            "qty": 3,
+            "type": "misc",
+            "formula": "",
+            "desc": "Bahan crafting obat penyembuh."
+          },
+          {
+            "id": "mat_ember",
+            "name": "Ember Core",
+            "qty": 2,
+            "type": "misc",
+            "formula": "",
+            "desc": "Inti api loot monster untuk crafting elixir."
+          },
+          {
+            "id": "mat_frost",
+            "name": "Frost Shard",
+            "qty": 2,
+            "type": "misc",
+            "formula": "",
+            "desc": "Kristal es untuk meracik Frost Nova Bomb."
+          }
+        ],
+        "companions": [
+          {
+            "id": "cmp_wolf",
+            "name": "Shadow Wolf",
+            "hp_max": 38,
+            "ac": 14,
+            "element": "ice",
+            "mp_cost": 0,
+            "sp_cost": 3,
+            "duration": 0,
+            "color": "#38bdf8",
+            "desc": "Companion serigala bayangan es (Permanen) — siap kombo Melt!",
+            "skills": [
+              {
+                "id": "csk_wolf_bite",
+                "nama": "Frost Bite",
+                "action": "damage",
+                "targetScope": "single",
+                "formula": "1d10+3",
+                "element": "ice"
+              },
+              {
+                "id": "csk_wolf_howl",
+                "nama": "Pack Howl (ATK↑)",
+                "action": "buff",
+                "targetScope": "all_allies",
+                "formula": "25",
+                "element": "",
+                "effectType": "atk_up",
+                "effectFormula": "25",
+                "effectRounds": 2,
+                "cooldown": 3
+              }
+            ]
+          },
+          {
+            "id": "cmp_ifrit",
+            "name": "Ifrit Spirit",
+            "hp_max": 30,
+            "ac": 13,
+            "element": "fire",
+            "mp_cost": 5,
+            "sp_cost": 0,
+            "duration": 3,
+            "color": "#fb923c",
+            "desc": "Roh api sementara (3 ronde) dengan serangan AoE & Burn!",
+            "skills": [
+              {
+                "id": "csk_ifrit_claw",
+                "nama": "Ember Claw",
+                "action": "damage",
+                "targetScope": "single",
+                "formula": "1d8+3",
+                "element": "fire",
+                "effectType": "dot",
+                "effectFormula": "1d4",
+                "effectRounds": 2
+              },
+              {
+                "id": "csk_ifrit_nova",
+                "nama": "Flame Nova",
+                "action": "damage",
+                "targetScope": "all_enemies",
+                "formula": "1d6+2",
+                "element": "fire",
+                "cooldown": 2
+              }
+            ]
+          }
+        ],
+        "talents": [
+          "tl_atk1",
+          "tl_def1"
+        ],
+        "titles": [
+          "boss_slayer"
+        ],
+        "activeTitle": "boss_slayer",
+        "buffs": [],
+        "notes": ""
+      },
+      "unlockedClasses": [
+        "cls_mxlcbq4j_wi62m",
+        "cls_mxlcbq4j_xj3hi"
+      ],
+      "appliedClassBonuses": [
+        "cls_mxlcbq4j_wi62m",
+        "cls_mxlcbq4j_xj3hi"
+      ],
+      "classHistory": [
+        "cls_mxlcbq4j_wi62m",
+        "cls_mxlcbq4j_xj3hi"
+      ],
+      "levelup": null
+    },
+    "p_lyra": {
+      "id": "p_lyra",
+      "name": "Lyra",
+      "socketId": null,
+      "sheet": {
+        "nama_karakter": "Lyra",
+        "kelas": "Archmage",
+        "kelas_id": "cls_mxlcbq4k_pwtcr",
+        "ras": "High Elf",
+        "lv": 5,
+        "exp": 7000,
+        "kelas_exp": 450,
+        "element": "ice",
+        "portrait": "",
+        "ability": {
+          "str": {
+            "score": 10
+          },
+          "dex": {
+            "score": 14
+          },
+          "con": {
+            "score": 12
+          },
+          "int": {
+            "score": 18
+          },
+          "wis": {
+            "score": 14
+          },
+          "cha": {
+            "score": 14
+          }
+        },
+        "max_hp": 38,
+        "current_hp": 43,
+        "mp_max": 35,
+        "mp_current": 61,
+        "sp_max": 15,
+        "sp_current": 15,
+        "ac": 12,
+        "initiative": "",
+        "gold": 200,
+        "weapons": [
+          {
+            "id": "wp_staff",
+            "nama": "Glacial Star Staff",
+            "atk_bonus": 2,
+            "damage": "1d8+3",
+            "element": "ice",
+            "desc": "Tongkat kristal es kuno."
+          }
+        ],
+        "gears": [
+          {
+            "key": "helmet",
+            "label": "Helmet",
+            "item": "",
+            "stat": "ac",
+            "amount": 0,
+            "equipped": false
+          },
+          {
+            "key": "armor",
+            "label": "Armor",
+            "item": "Leather Vest",
+            "stat": "ac",
+            "amount": 1,
+            "equipped": true
+          },
+          {
+            "key": "gloves",
+            "label": "Gloves",
+            "item": "",
+            "stat": "atk",
+            "amount": 0,
+            "equipped": false
+          },
+          {
+            "key": "boots",
+            "label": "Boots",
+            "item": "",
+            "stat": "sp_max",
+            "amount": 0,
+            "equipped": false
+          },
+          {
+            "key": "acc1",
+            "label": "Accessory I",
+            "item": "",
+            "stat": "hp_max",
+            "amount": 0,
+            "equipped": false
+          },
+          {
+            "key": "acc2",
+            "label": "Accessory II",
+            "item": "",
+            "stat": "mp_max",
+            "amount": 0,
+            "equipped": false
+          }
+        ],
+        "skills": [
+          {
+            "id": "sk_lyra_1",
+            "nama": "Blizzard AoE",
+            "cat": "active",
+            "action": "damage",
+            "targetScope": "all_enemies",
+            "formula": "2d8+3",
+            "mp_cost": 6,
+            "cooldown": 2,
+            "element": "ice",
+            "approved": true,
+            "desc": "Badai es AoE ke semua musuh!"
+          },
+          {
+            "id": "sk_lyra_2",
+            "nama": "Sanctuary Wave",
+            "cat": "active",
+            "action": "heal",
+            "targetScope": "all_allies",
+            "formula": "1d8+3",
+            "mp_cost": 6,
+            "cooldown": 2,
+            "element": "light",
+            "effectType": "hot",
+            "effectFormula": "1d6+2",
+            "effectRounds": 3,
+            "approved": true,
+            "desc": "Heal + HoT seluruh party 3 ronde."
+          },
+          {
+            "id": "sk_lyra_haste",
+            "nama": "Temporal Haste",
+            "cat": "active",
+            "action": "buff",
+            "targetScope": "single",
+            "formula": "5",
+            "mp_cost": 5,
+            "cooldown": 3,
+            "element": "wind",
+            "effectType": "haste",
+            "effectFormula": "5",
+            "effectRounds": 3,
+            "approved": true,
+            "desc": "⏩ Percepat waktu: +5 Initiative, -1 semua Cooldown & +20% Crit!"
+          },
+          {
+            "id": "sk_lyra_grav",
+            "nama": "Gravity Crush",
+            "cat": "active",
+            "action": "gravity",
+            "targetScope": "single",
+            "formula": "25",
+            "mp_cost": 6,
+            "cooldown": 3,
+            "element": "dark",
+            "approved": true,
+            "desc": "🌀 Tekan gravitasi: potong 25% HP target saat ini!"
+          },
+          {
+            "id": "sk_lyra_eq",
+            "nama": "Soul Equalize",
+            "cat": "active",
+            "action": "hp_equalize",
+            "targetScope": "all_allies",
+            "formula": "10",
+            "mp_cost": 6,
+            "cooldown": 3,
+            "element": "light",
+            "approved": true,
+            "desc": "⚖️ Ratakan % HP seluruh party lalu +10% bonus heal!"
+          },
+          {
+            "id": "sk_lyra_mimic",
+            "nama": "Arcane Mimic",
+            "cat": "active",
+            "action": "mimic",
+            "targetScope": "single",
+            "formula": "1",
+            "mp_cost": 4,
+            "cooldown": 2,
+            "element": "",
+            "approved": true,
+            "desc": "🪞 Tiru & eksekusi ulang aksi terakhir yang baru saja terjadi di battle!"
+          },
+          {
+            "id": "sk_lyra_encore",
+            "nama": "Encore!",
+            "cat": "active",
+            "action": "encore",
+            "targetScope": "single",
+            "formula": "6",
+            "mp_cost": 5,
+            "cooldown": 3,
+            "element": "light",
+            "approved": true,
+            "desc": "🎵 Reset seluruh Cooldown kawan + pulihkan +6 MP & +6 SP!"
+          },
+          {
+            "id": "sk_lyra_pull",
+            "nama": "Singularity Pull",
+            "cat": "active",
+            "action": "pull_tokens",
+            "targetScope": "all_enemies",
+            "formula": "2d6+2",
+            "mp_cost": 6,
+            "cooldown": 3,
+            "element": "dark",
+            "approved": true,
+            "desc": "🌀 Tarik semua token musuh di Battle Map mendekat ke 1 titik + damage!"
+          },
+          {
+            "id": "sk_lyra_sleep",
+            "nama": "Lullaby of Slumber",
+            "cat": "active",
+            "action": "debuff",
+            "targetScope": "single",
+            "formula": "1",
+            "mp_cost": 5,
+            "cooldown": 3,
+            "element": "wind",
+            "effectType": "sleep",
+            "effectFormula": "1",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "💤 Tidurkan musuh (skip giliran; serangan pertama yang membangunkannya ×2 DMG!)."
+          },
+          {
+            "id": "sk_lyra_over",
+            "nama": "Heroic Overdrive",
+            "cat": "active",
+            "action": "overdrive",
+            "targetScope": "single",
+            "formula": "10",
+            "mp_cost": 7,
+            "cooldown": 4,
+            "element": "light",
+            "effectType": "crit_up",
+            "effectFormula": "40",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "🌟 +10 MP/SP, Crit Mastery (+40% Crit / +50% Crit DMG) & −1 semua CD kawan!"
+          },
+          {
+            "id": "sk_lyra_solemn",
+            "nama": "Solemn Aegis",
+            "cat": "active",
+            "action": "buff",
+            "targetScope": "all_allies",
+            "formula": "1",
+            "mp_cost": 9,
+            "cooldown": 5,
+            "element": "light",
+            "effectType": "solemn_def",
+            "effectFormula": "1",
+            "effectRounds": 2,
+            "approved": true,
+            "desc": "💠 Pertahanan mutlak seluruh party — menahan bahkan serangan Pierce Invuln!"
+          },
+          {
+            "id": "ps_lyra_1",
+            "nama": "MP Saver",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "mp_saver",
+            "passiveVal": 30,
+            "formula": "30",
+            "approved": true,
+            "desc": "★ Passive: hemat 30% biaya MP!"
+          },
+          {
+            "id": "ps_lyra_mr",
+            "nama": "Magic Resistance",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "magic_resist",
+            "passiveVal": 25,
+            "formula": "25",
+            "approved": true,
+            "desc": "★ Passive: -25% damage elemental & 35% kebal debuff!"
+          },
+          {
+            "id": "ps_lyra_tc",
+            "nama": "Territory Creation",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "territory_creation",
+            "passiveVal": 20,
+            "formula": "20",
+            "approved": true,
+            "desc": "★ Passive: +20% DMG sihir/elemental, Heal & Shield!"
+          },
+          {
+            "id": "ps_lyra_im",
+            "nama": "Independent Manifestation",
+            "cat": "passive",
+            "action": "passive",
+            "passiveType": "indep_manifest",
+            "passiveVal": 20,
+            "formula": "20",
+            "approved": true,
+            "desc": "★ Passive: 100% kebal Stun/Sleep/Confuse/Terror & +20% Crit Rate!"
+          }
+        ],
+        "inventory": [
+          {
+            "id": "it_mxlcbq4m_e9ts9",
+            "name": "Potion of Healing",
+            "qty": 2,
+            "type": "heal",
+            "formula": "2d4+2",
+            "desc": "Memulihkan HP instan."
+          },
+          {
+            "id": "it_mxlcbq4m_20x60",
+            "name": "Antidote Herb",
+            "qty": 1,
+            "type": "cure",
+            "formula": "",
+            "desc": "Menghapus semua debuff & status buruk."
+          }
+        ],
+        "companions": [],
+        "talents": [],
+        "titles": [],
+        "activeTitle": "",
+        "buffs": [],
+        "notes": ""
+      },
+      "unlockedClasses": [
+        "cls_mxlcbq4k_ma30t",
+        "cls_mxlcbq4k_pwtcr"
+      ],
+      "appliedClassBonuses": [
+        "cls_mxlcbq4k_ma30t",
+        "cls_mxlcbq4k_pwtcr"
+      ],
+      "classHistory": [
+        "cls_mxlcbq4k_ma30t",
+        "cls_mxlcbq4k_pwtcr"
+      ],
+      "levelup": null
+    }
+  },
+  "npcs": {
+    "npc_ignis": {
+      "id": "npc_ignis",
+      "name": "Ignis, Ash Warden (Boss)",
+      "cr": "5",
+      "hp_max": 120,
+      "ac": 14,
+      "element": "fire",
+      "skills": [
+        {
+          "nama": "Magma Claw",
+          "action": "damage",
+          "formula": "2d6+3",
+          "element": "fire"
+        },
+        {
+          "nama": "Cinder Roar",
+          "action": "damage",
+          "formula": "2d4+2",
+          "element": "fire"
+        }
+      ]
+    },
+    "npc_frost": {
+      "id": "npc_frost",
+      "name": "Frost Sentinel",
+      "cr": "2",
+      "hp_max": 55,
+      "ac": 13,
+      "element": "ice",
+      "skills": [
+        {
+          "nama": "Glacial Spear",
+          "action": "damage",
+          "formula": "1d8+3",
+          "element": "ice"
+        }
+      ]
+    },
+    "npc_shaman": {
+      "id": "npc_shaman",
+      "name": "Venom Goblin Shaman",
+      "cr": "1",
+      "hp_max": 40,
+      "ac": 12,
+      "element": "water",
+      "skills": [
+        {
+          "nama": "Venom Splash",
+          "action": "damage",
+          "formula": "1d6+2",
+          "element": "water"
+        }
+      ]
+    }
+  },
+  "classes": {
+    "cls_mxlcbq4j_wi62m": {
+      "id": "cls_mxlcbq4j_wi62m",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Power Slash",
+          "cat": "active",
+          "action": "damage",
+          "targetScope": "single",
+          "formula": "1d8+3",
+          "sp_cost": 3,
+          "cooldown": 0,
+          "element": "",
+          "approved": true,
+          "desc": "Tebasan kuat."
+        },
+        {
+          "nama": "Counter Stance",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "single",
+          "formula": "1d8+2",
+          "sp_cost": 4,
+          "cooldown": 2,
+          "element": "",
+          "effectType": "counter",
+          "effectRounds": 2,
+          "effectFormula": "1d8+2",
+          "approved": true,
+          "desc": "Siaga Counter: otomatis balas serang tiap dipukul!"
+        }
+      ],
+      "nama": "Swordsman",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 8,
+        "mp": 0,
+        "sp": 6,
+        "ac": 1
+      },
+      "deskripsi": "Pendekar garis depan serbaguna."
+    },
+    "cls_mxlcbq4j_xj3hi": {
+      "id": "cls_mxlcbq4j_xj3hi",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Flame Cleave",
+          "cat": "active",
+          "action": "damage",
+          "targetScope": "all_enemies",
+          "formula": "2d6+3",
+          "mp_cost": 6,
+          "cooldown": 2,
+          "element": "fire",
+          "effectType": "dot",
+          "effectRounds": 2,
+          "effectFormula": "1d6",
+          "approved": true,
+          "desc": "Tebasan api AoE semua musuh + Burn 2 ronde."
+        },
+        {
+          "nama": "Inferno Charge",
+          "cat": "ultimate",
+          "action": "ultimate",
+          "targetScope": "single",
+          "formula": "4d8+6",
+          "mp_cost": 12,
+          "cooldown": 3,
+          "element": "fire",
+          "approved": true,
+          "desc": "Serbuan kobaran api dahsyat."
+        }
+      ],
+      "nama": "Fire Knight",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4j_wi62m",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 20,
+        "mp": 10,
+        "sp": 8,
+        "ac": 1
+      },
+      "deskripsi": "Ksatria bersenjata api membara."
+    },
+    "cls_mxlcbq4j_71l8x": {
+      "id": "cls_mxlcbq4j_71l8x",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Aegis Barrier",
+          "cat": "active",
+          "action": "shield",
+          "targetScope": "all_allies",
+          "formula": "2d8+6",
+          "mp_cost": 7,
+          "cooldown": 3,
+          "element": "light",
+          "effectType": "def_up",
+          "effectRounds": 2,
+          "effectFormula": "2",
+          "approved": true,
+          "desc": "Perisai seluruh party + DEF↑ 2 ronde!"
+        },
+        {
+          "nama": "Iron Provoke",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 3,
+          "cooldown": 2,
+          "element": "",
+          "effectType": "taunt",
+          "effectRounds": 2,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Taunt: paksa semua musuh AI menyerangmu selama 2 ronde!"
+        }
+      ],
+      "nama": "Paladin",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4j_wi62m",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 25,
+        "mp": 15,
+        "sp": 5,
+        "ac": 2
+      },
+      "deskripsi": "Pelindung suci dengan Barrier, Taunt & cahaya."
+    },
+    "cls_mxlcbq4j_kqe8s": {
+      "id": "cls_mxlcbq4j_kqe8s",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Fortress Wall",
+          "cat": "active",
+          "action": "shield",
+          "targetScope": "single",
+          "formula": "3d8+10",
+          "sp_cost": 5,
+          "cooldown": 2,
+          "element": "earth",
+          "effectType": "taunt",
+          "effectRounds": 2,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Bentuk perisai raksasa + Taunt 2 ronde!"
+        },
+        {
+          "nama": "Aegis Slam",
+          "cat": "active",
+          "action": "copy_shield_dmg",
+          "targetScope": "single",
+          "formula": "1d6",
+          "sp_cost": 4,
+          "cooldown": 2,
+          "element": "earth",
+          "approved": true,
+          "desc": "Hantam musuh dengan damage sebesar total Shield aktif + AC kamu!"
+        }
+      ],
+      "nama": "Bastion Warden",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4j_wi62m",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 32,
+        "mp": 5,
+        "sp": 10,
+        "ac": 3
+      },
+      "deskripsi": "Benteng berjalan yang mengubah Shield & AC menjadi serangan penghancur."
+    },
+    "cls_mxlcbq4j_4oog0": {
+      "id": "cls_mxlcbq4j_4oog0",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Solar Cataclysm",
+          "cat": "ultimate",
+          "action": "ultimate",
+          "targetScope": "all_enemies",
+          "formula": "5d10+8",
+          "mp_cost": 20,
+          "cooldown": 4,
+          "element": "fire",
+          "effectType": "dot",
+          "effectRounds": 3,
+          "effectFormula": "2d6",
+          "approved": true,
+          "desc": "Ledakan matahari AoE + Burn berat 3 ronde."
+        }
+      ],
+      "nama": "Flame Emperor",
+      "tier": 3,
+      "parent_id": "cls_mxlcbq4j_xj3hi",
+      "lv_req": 10,
+      "exp_req": 1200,
+      "bonus": {
+        "hp": 35,
+        "mp": 20,
+        "sp": 12,
+        "ac": 2
+      },
+      "deskripsi": "Penguasa api tertinggi."
+    },
+    "cls_mxlcbq4k_ma30t": {
+      "id": "cls_mxlcbq4k_ma30t",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Arcane Bolt",
+          "cat": "active",
+          "action": "damage",
+          "targetScope": "single",
+          "formula": "1d10+2",
+          "mp_cost": 3,
+          "cooldown": 0,
+          "element": "lightning",
+          "approved": true,
+          "desc": "Panah petir sihir."
+        },
+        {
+          "nama": "Mirror Reflect",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "single",
+          "formula": "40",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "light",
+          "effectType": "reflect",
+          "effectRounds": 2,
+          "effectFormula": "40",
+          "approved": true,
+          "desc": "Reflect: pantulkan 40% damage kembali ke penyerang!"
+        }
+      ],
+      "nama": "Mage",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 0,
+        "mp": 15,
+        "sp": 0,
+        "ac": 0
+      },
+      "deskripsi": "Perapal mantra elemen jarak jauh."
+    },
+    "cls_mxlcbq4k_pwtcr": {
+      "id": "cls_mxlcbq4k_pwtcr",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Fireball AoE",
+          "cat": "active",
+          "action": "damage",
+          "targetScope": "all_enemies",
+          "formula": "3d8+4",
+          "mp_cost": 10,
+          "cooldown": 2,
+          "element": "fire",
+          "approved": true,
+          "desc": "Bola api AoE menghantam semua musuh!"
+        },
+        {
+          "nama": "Chrono Time Bomb",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "single",
+          "formula": "4d8+6",
+          "mp_cost": 7,
+          "cooldown": 3,
+          "element": "lightning",
+          "effectType": "time_bomb",
+          "effectRounds": 2,
+          "effectFormula": "4d8+6",
+          "approved": true,
+          "desc": "Pasang bom waktu 2 ronde — meledak dahsyat saat durasi habis!"
+        },
+        {
+          "nama": "Territory Creation",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "territory_creation",
+          "passiveVal": 20,
+          "formula": "20",
+          "approved": true,
+          "desc": "★ Passive Kelas: +20% damage sihir/elemen, Heal & Shield!"
+        }
+      ],
+      "nama": "Archmage",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_ma30t",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 10,
+        "mp": 30,
+        "sp": 0,
+        "ac": 1
+      },
+      "deskripsi": "Ahli sihir elemental & manipulasi ruang-waktu."
+    },
+    "cls_mxlcbq4k_1v21t": {
+      "id": "cls_mxlcbq4k_1v21t",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Chronoshift Rewind",
+          "cat": "active",
+          "action": "rewind",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 6,
+          "cooldown": 3,
+          "element": "light",
+          "approved": true,
+          "desc": "Putar balik waktu target — kembalikan HP ke kondisi sebelumnya & hapus debuff!"
+        },
+        {
+          "nama": "Time Stop Stasis",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "all_enemies",
+          "formula": "1",
+          "mp_cost": 11,
+          "cooldown": 4,
+          "element": "ice",
+          "effectType": "stun",
+          "effectRounds": 1,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Bekukan waktu semua musuh selama 1 ronde!"
+        },
+        {
+          "nama": "High-Speed Divine Words",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "divine_words",
+          "passiveVal": 8,
+          "formula": "8",
+          "approved": true,
+          "desc": "★ Passive Kelas: +8 MP awal battle & kurangi −1 CD skill yang dipakai!"
+        }
+      ],
+      "nama": "Chronomancer",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_ma30t",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 12,
+        "mp": 32,
+        "sp": 4,
+        "ac": 1
+      },
+      "deskripsi": "Pengendali aliran waktu: Rewind HP, Haste, Slow & Time Stop."
+    },
+    "cls_mxlcbq4k_pmi2p": {
+      "id": "cls_mxlcbq4k_pmi2p",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Chrono Acceleration",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "all_allies",
+          "formula": "5",
+          "mp_cost": 10,
+          "cooldown": 4,
+          "element": "wind",
+          "effectType": "haste",
+          "effectRounds": 3,
+          "effectFormula": "5",
+          "approved": true,
+          "desc": "Haste seluruh party (+5 Init, -1 CD tiap ronde, +20% Crit)!"
+        },
+        {
+          "nama": "Gravity Singularity",
+          "cat": "ultimate",
+          "action": "gravity",
+          "targetScope": "all_enemies",
+          "formula": "30",
+          "mp_cost": 14,
+          "cooldown": 4,
+          "element": "dark",
+          "approved": true,
+          "desc": "Potong 30% HP saat ini dari SEMUA musuh sekaligus!"
+        },
+        {
+          "nama": "Independent Manifestation",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "indep_manifest",
+          "passiveVal": 20,
+          "formula": "20",
+          "approved": true,
+          "desc": "★ Passive Kelas: kebal 100% Stun/Sleep/Confuse/Terror + Crit↑!"
+        }
+      ],
+      "nama": "Time Lord",
+      "tier": 3,
+      "parent_id": "cls_mxlcbq4k_1v21t",
+      "lv_req": 10,
+      "exp_req": 1200,
+      "bonus": {
+        "hp": 22,
+        "mp": 45,
+        "sp": 8,
+        "ac": 2
+      },
+      "deskripsi": "Penguasa mutlak ruang & waktu — percepat party & jatuhkan bom waktu massal."
+    },
+    "cls_mxlcbq4k_cbjlo": {
+      "id": "cls_mxlcbq4k_cbjlo",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Void Devour",
+          "cat": "active",
+          "action": "steal_buffs",
+          "targetScope": "single",
+          "formula": "1d8+2",
+          "mp_cost": 6,
+          "cooldown": 3,
+          "element": "dark",
+          "approved": true,
+          "desc": "Curi Shield & seluruh Buff musuh untuk dirimu sendiri!"
+        },
+        {
+          "nama": "Singularity Pull",
+          "cat": "active",
+          "action": "pull_tokens",
+          "targetScope": "all_enemies",
+          "formula": "2d6+2",
+          "mp_cost": 7,
+          "cooldown": 3,
+          "element": "dark",
+          "approved": true,
+          "desc": "Tarik semua token musuh di peta ke 1 titik + damage gravitasi!"
+        },
+        {
+          "nama": "Phase Shift",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 6,
+          "cooldown": 4,
+          "element": "dark",
+          "effectType": "phase",
+          "effectRounds": 1,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Kebal 100% dari semua serangan selama 1 ronde!"
+        },
+        {
+          "nama": "Boundary of Emptiness",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "void_boundary",
+          "passiveVal": 15,
+          "formula": "15",
+          "approved": true,
+          "desc": "★ Passive Kelas: semua serangan tembus DEF + 15% peluang Rupture!"
+        }
+      ],
+      "nama": "Void Walker",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_ma30t",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 14,
+        "mp": 28,
+        "sp": 8,
+        "ac": 2
+      },
+      "deskripsi": "Pengembara dimensi hampa — curi buff, tarik token musuh & kebal dimensi."
+    },
+    "cls_mxlcbq4k_vyycb": {
+      "id": "cls_mxlcbq4k_vyycb",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Blood Pact",
+          "cat": "active",
+          "action": "blood_sacrifice",
+          "targetScope": "single",
+          "formula": "3d8+4",
+          "sp_cost": 3,
+          "cooldown": 2,
+          "element": "dark",
+          "approved": true,
+          "desc": "Kurbankan 25% HP sendiri → ×1.8 DMG & +6 SP!"
+        },
+        {
+          "nama": "Crimson Transfusion",
+          "cat": "active",
+          "action": "transfusion",
+          "targetScope": "single",
+          "formula": "25",
+          "mp_cost": 3,
+          "cooldown": 1,
+          "element": "dark",
+          "approved": true,
+          "desc": "Kurbankan 25% HP untuk menyembuhkan kawan 2× lipat!"
+        },
+        {
+          "nama": "Blood Link",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "single",
+          "formula": "50",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "dark",
+          "effectType": "blood_link",
+          "effectRounds": 3,
+          "effectFormula": "50",
+          "approved": true,
+          "desc": "50% damage yang kamu terima ikut melukai target selama 3 ronde!"
+        }
+      ],
+      "nama": "Hemomancer",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_ma30t",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 28,
+        "mp": 20,
+        "sp": 4,
+        "ac": 0
+      },
+      "deskripsi": "Penyihir darah berisiko tinggi: bakar HP, transfer nyawa & ikat luka."
+    },
+    "cls_mxlcbq4k_6qqef": {
+      "id": "cls_mxlcbq4k_6qqef",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Vampiric Drain",
+          "cat": "active",
+          "action": "lifesteal",
+          "targetScope": "single",
+          "formula": "2d8+4",
+          "mp_cost": 6,
+          "cooldown": 1,
+          "element": "dark",
+          "approved": true,
+          "desc": "Lifesteal: serang & sedot 50% damage jadi HP!"
+        }
+      ],
+      "nama": "Necromancer",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_ma30t",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 12,
+        "mp": 25,
+        "sp": 0,
+        "ac": 0
+      },
+      "deskripsi": "Pengendali bayangan & jiwa gelap."
+    },
+    "cls_mxlcbq4k_4jev8": {
+      "id": "cls_mxlcbq4k_4jev8",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Expose Weakness",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "single",
+          "formula": "35",
+          "sp_cost": 4,
+          "cooldown": 2,
+          "element": "",
+          "effectType": "vulnerable",
+          "effectRounds": 2,
+          "effectFormula": "35",
+          "approved": true,
+          "desc": "Vulnerable: target menerima +35% damage selama 2 ronde!"
+        }
+      ],
+      "nama": "Rogue",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 4,
+        "mp": 0,
+        "sp": 10,
+        "ac": 1
+      },
+      "deskripsi": "Pengintai gesit spesialis serangan kritis."
+    },
+    "cls_mxlcbq4k_kg8e3": {
+      "id": "cls_mxlcbq4k_kg8e3",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Shield Breaker",
+          "cat": "active",
+          "action": "dispel",
+          "targetScope": "single",
+          "formula": "2d6+4",
+          "sp_cost": 5,
+          "cooldown": 2,
+          "element": "dark",
+          "approved": true,
+          "desc": "Hancurkan Shield & hapus semua buff musuh!"
+        }
+      ],
+      "nama": "Shadow Assassin",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_4jev8",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 14,
+        "mp": 8,
+        "sp": 16,
+        "ac": 2
+      },
+      "deskripsi": "Pembunuh bayangan mematikan."
+    },
+    "cls_mxlcbq4k_wag8h": {
+      "id": "cls_mxlcbq4k_wag8h",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Guillotine Scythe",
+          "cat": "active",
+          "action": "execution",
+          "targetScope": "single",
+          "formula": "2d8+4",
+          "sp_cost": 5,
+          "cooldown": 2,
+          "element": "dark",
+          "approved": true,
+          "desc": "×2.5 DMG jika HP target <35%; bila Kill dapat +30% MP, +30% SP & −1 semua CD!"
+        },
+        {
+          "nama": "Soul Harvest",
+          "cat": "active",
+          "action": "lifesteal",
+          "targetScope": "all_enemies",
+          "formula": "2d6+2",
+          "mp_cost": 6,
+          "cooldown": 3,
+          "element": "dark",
+          "approved": true,
+          "desc": "Tebasan sabit AoE menyedot HP semua musuh!"
+        }
+      ],
+      "nama": "Soul Reaper",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_4jev8",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 16,
+        "mp": 14,
+        "sp": 14,
+        "ac": 1
+      },
+      "deskripsi": "Pencabut nyawa spesialis eksekusi musuh sekarat."
+    },
+    "cls_mxlcbq4k_6vlqw": {
+      "id": "cls_mxlcbq4k_6vlqw",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Wind Volley",
+          "cat": "active",
+          "action": "damage",
+          "targetScope": "all_enemies",
+          "formula": "2d6+3",
+          "sp_cost": 6,
+          "cooldown": 2,
+          "element": "wind",
+          "approved": true,
+          "desc": "Hujan panah angin menghantam semua musuh!"
+        }
+      ],
+      "nama": "Ranger",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_4jev8",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 16,
+        "mp": 6,
+        "sp": 14,
+        "ac": 1
+      },
+      "deskripsi": "Pemanah ulung penjelajah rimba."
+    },
+    "cls_mxlcbq4k_uu0iu": {
+      "id": "cls_mxlcbq4k_uu0iu",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Jackpot Roulette",
+          "cat": "active",
+          "action": "gamble",
+          "targetScope": "single",
+          "formula": "2d8+3",
+          "mp_cost": 3,
+          "cooldown": 1,
+          "element": "",
+          "approved": true,
+          "desc": "Roll 1d6: angka 4-5 = ×1.8 DMG, angka 6 = JACKPOT ×2.8 + Reset semua CD!"
+        },
+        {
+          "nama": "Loaded Dice",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 4,
+          "cooldown": 3,
+          "element": "",
+          "effectType": "loaded",
+          "effectRounds": 2,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Jamin serangan/heal berikutnya Auto-Crit & Max Roll!"
+        }
+      ],
+      "nama": "Gambler",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 6,
+        "mp": 8,
+        "sp": 8,
+        "ac": 1
+      },
+      "deskripsi": "Penjudi takdir yang bertarung mengandalkan keberuntungan dadu."
+    },
+    "cls_mxlcbq4k_bn9u3": {
+      "id": "cls_mxlcbq4k_bn9u3",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "All-In Roulette",
+          "cat": "active",
+          "action": "gamble",
+          "targetScope": "all_enemies",
+          "formula": "2d8+4",
+          "mp_cost": 7,
+          "cooldown": 2,
+          "element": "lightning",
+          "approved": true,
+          "desc": "Jackpot Roulette AoE ke seluruh musuh!"
+        },
+        {
+          "nama": "Arcane Mimic",
+          "cat": "active",
+          "action": "mimic",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 5,
+          "cooldown": 2,
+          "element": "",
+          "approved": true,
+          "desc": "Tiru aksi/skill terakhir di medan tempur!"
+        }
+      ],
+      "nama": "Fate Weaver",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_uu0iu",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 14,
+        "mp": 20,
+        "sp": 14,
+        "ac": 2
+      },
+      "deskripsi": "Master manipulasi probabilitas, roulette massal & peniru takdir."
+    },
+    "cls_mxlcbq4k_jyvt5": {
+      "id": "cls_mxlcbq4k_jyvt5",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Phantom Decoy",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "single",
+          "formula": "1d8+2",
+          "mp_cost": 4,
+          "cooldown": 2,
+          "element": "dark",
+          "effectType": "evade",
+          "effectRounds": 2,
+          "effectFormula": "1d8+2",
+          "approved": true,
+          "desc": "Hindari serangan berikutnya (0 DMG) & klon meledak balik!"
+        },
+        {
+          "nama": "Fate Swap",
+          "cat": "active",
+          "action": "swap_debuffs",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "dark",
+          "approved": true,
+          "desc": "Pindahkan semua debuff-mu langsung ke musuh!"
+        }
+      ],
+      "nama": "Illusionist",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 4,
+        "mp": 14,
+        "sp": 4,
+        "ac": 1
+      },
+      "deskripsi": "Ahli tipu daya bayangan yang membuat musuh memukul udara kosong."
+    },
+    "cls_mxlcbq4k_kqztz": {
+      "id": "cls_mxlcbq4k_kqztz",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Marionette Control",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 6,
+          "cooldown": 3,
+          "element": "dark",
+          "effectType": "confuse",
+          "effectRounds": 2,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Paksa musuh menyerang temannya sendiri di gilirannya!"
+        },
+        {
+          "nama": "Mirror Clones",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "all_allies",
+          "formula": "1d6+2",
+          "mp_cost": 8,
+          "cooldown": 4,
+          "element": "dark",
+          "effectType": "evade",
+          "effectRounds": 2,
+          "effectFormula": "1d6+2",
+          "approved": true,
+          "desc": "Beri Phantom Decoy (Evade) ke seluruh party!"
+        }
+      ],
+      "nama": "Puppeteer",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_jyvt5",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 12,
+        "mp": 28,
+        "sp": 6,
+        "ac": 2
+      },
+      "deskripsi": "Dalang boneka ilusi yang mengendalikan pikiran musuh."
+    },
+    "cls_mxlcbq4k_jd5dy": {
+      "id": "cls_mxlcbq4k_jd5dy",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Acid Flask",
+          "cat": "active",
+          "action": "damage",
+          "targetScope": "single",
+          "formula": "1d8+2",
+          "mp_cost": 3,
+          "cooldown": 0,
+          "element": "water",
+          "effectType": "dot",
+          "effectRounds": 3,
+          "effectFormula": "1d6+1",
+          "approved": true,
+          "desc": "Lempar ramuan asam + racun DoT 3 ronde."
+        },
+        {
+          "nama": "Pandemic Spread",
+          "cat": "active",
+          "action": "spread_debuffs",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "water",
+          "approved": true,
+          "desc": "Sebarkan semua debuff dari 1 musuh ke seluruh musuh lain!"
+        }
+      ],
+      "nama": "Alchemist",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 6,
+        "mp": 12,
+        "sp": 4,
+        "ac": 0
+      },
+      "deskripsi": "Peracik ramuan asam, racun berantai & bom alkimia."
+    },
+    "cls_mxlcbq4k_5vjxk": {
+      "id": "cls_mxlcbq4k_5vjxk",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Plague Detonate",
+          "cat": "active",
+          "action": "detonate_dots",
+          "targetScope": "single",
+          "formula": "2d6+3",
+          "mp_cost": 6,
+          "cooldown": 2,
+          "element": "dark",
+          "approved": true,
+          "desc": "Ledakkan semua DoT/Debuff di musuh jadi damage instan brutal!"
+        },
+        {
+          "nama": "Toxic Miasma",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "all_enemies",
+          "formula": "1d6+2",
+          "mp_cost": 7,
+          "cooldown": 3,
+          "element": "water",
+          "effectType": "dot",
+          "effectRounds": 3,
+          "effectFormula": "1d6+2",
+          "approved": true,
+          "desc": "Racuni seluruh musuh selama 3 ronde (siap diledakkan!)."
+        },
+        {
+          "nama": "Item Construction",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "item_construction",
+          "passiveVal": 35,
+          "formula": "35",
+          "approved": true,
+          "desc": "★ Passive Kelas: semua debuff +1 ronde & DoT +35% lebih sakit!"
+        },
+        {
+          "nama": "Cursed Bloodline",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "cursed_blood",
+          "passiveVal": 1,
+          "formula": "1",
+          "approved": true,
+          "desc": "★ Passive Kelas: tiap serangan kena otomatis pasang Curse DoT 2 ronde!"
+        }
+      ],
+      "nama": "Plague Doctor",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_jd5dy",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 16,
+        "mp": 26,
+        "sp": 6,
+        "ac": 1
+      },
+      "deskripsi": "Dokter wabah yang meledakkan tumpukan racun & debuff sekaligus."
+    },
+    "cls_mxlcbq4k_rhopz": {
+      "id": "cls_mxlcbq4k_rhopz",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Lullaby of Slumber",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "wind",
+          "effectType": "sleep",
+          "effectRounds": 2,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Tidurkan musuh (skip giliran; serangan pembangun pertama ×2 DMG!)."
+        },
+        {
+          "nama": "Battle Anthem",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "all_allies",
+          "formula": "25",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "light",
+          "effectType": "atk_up",
+          "effectRounds": 3,
+          "effectFormula": "25",
+          "approved": true,
+          "desc": "Naikkan ATK seluruh party +25% (3 ronde)."
+        }
+      ],
+      "nama": "Bard",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 6,
+        "mp": 12,
+        "sp": 6,
+        "ac": 1
+      },
+      "deskripsi": "Penyair pengatur tempo battle: menidurkan musuh & membangkitkan semangat."
+    },
+    "cls_mxlcbq4k_4erdd": {
+      "id": "cls_mxlcbq4k_4erdd",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Encore!",
+          "cat": "active",
+          "action": "encore",
+          "targetScope": "single",
+          "formula": "6",
+          "mp_cost": 6,
+          "cooldown": 3,
+          "element": "light",
+          "approved": true,
+          "desc": "Reset seluruh Cooldown kawan + pulihkan +6 MP & +6 SP!"
+        },
+        {
+          "nama": "Symphony of Slumber",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "all_enemies",
+          "formula": "1",
+          "mp_cost": 9,
+          "cooldown": 4,
+          "element": "wind",
+          "effectType": "sleep",
+          "effectRounds": 2,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Tidurkan semua musuh sekaligus (hit pertama ×2 DMG)!"
+        }
+      ],
+      "nama": "Resonance Maestro",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_rhopz",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 14,
+        "mp": 28,
+        "sp": 10,
+        "ac": 1
+      },
+      "deskripsi": "Maestro musik agung yang me-reset Cooldown & menggandakan ritme party."
+    },
+    "cls_mxlcbq4k_pud2l": {
+      "id": "cls_mxlcbq4k_pud2l",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Coin Barrage",
+          "cat": "active",
+          "action": "coin_barrage",
+          "targetScope": "single",
+          "formula": "20",
+          "sp_cost": 2,
+          "cooldown": 1,
+          "element": "",
+          "approved": true,
+          "desc": "Lempar 20 Gold dari tas jadi True Damage tembus DEF & Shield!"
+        },
+        {
+          "nama": "Bounty Mark",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "single",
+          "formula": "60",
+          "sp_cost": 3,
+          "cooldown": 2,
+          "element": "",
+          "effectType": "bounty",
+          "effectRounds": 4,
+          "effectFormula": "60",
+          "approved": true,
+          "desc": "Tandai musuh: saat tumbang, party otomatis dapat +60 Gold!"
+        }
+      ],
+      "nama": "Merchant",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 8,
+        "mp": 4,
+        "sp": 8,
+        "ac": 1
+      },
+      "deskripsi": "Pedagang cerdik yang mengubah Gold menjadi senjata mematikan."
+    },
+    "cls_mxlcbq4k_zyq5g": {
+      "id": "cls_mxlcbq4k_zyq5g",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Golden Rain",
+          "cat": "active",
+          "action": "coin_barrage",
+          "targetScope": "all_enemies",
+          "formula": "40",
+          "sp_cost": 4,
+          "cooldown": 2,
+          "element": "light",
+          "approved": true,
+          "desc": "Bayar 40 Gold untuk menghujani SEMUA musuh dengan True Damage!"
+        },
+        {
+          "nama": "Golden Bribe",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "single",
+          "formula": "40",
+          "sp_cost": 3,
+          "cooldown": 3,
+          "element": "",
+          "effectType": "atk_down",
+          "effectRounds": 3,
+          "effectFormula": "40",
+          "approved": true,
+          "desc": "Suap musuh agar ATK-nya melemah drastis -40% selama 3 ronde!"
+        },
+        {
+          "nama": "Golden Rule",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "golden_rule",
+          "passiveVal": 12,
+          "formula": "12",
+          "approved": true,
+          "desc": "★ Passive Kelas: +12 Gold tiap Crit/Kill & +10% Diskon Toko!"
+        }
+      ],
+      "nama": "Golden Arbiter",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_pud2l",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 20,
+        "mp": 10,
+        "sp": 14,
+        "ac": 2
+      },
+      "deskripsi": "Penguasa emas & negosiasi: suap musuh & hujan koin emas massal."
+    },
+    "cls_mxlcbq4k_uxgnn": {
+      "id": "cls_mxlcbq4k_uxgnn",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Healing Light",
+          "cat": "active",
+          "action": "heal",
+          "targetScope": "single",
+          "formula": "2d6+3",
+          "mp_cost": 4,
+          "cooldown": 0,
+          "element": "light",
+          "effectType": "hot",
+          "effectRounds": 2,
+          "effectFormula": "1d4+2",
+          "approved": true,
+          "desc": "Heal + Regen HP 2 ronde."
+        },
+        {
+          "nama": "Purify Cleanse",
+          "cat": "active",
+          "action": "cleanse",
+          "targetScope": "all_allies",
+          "formula": "1d4",
+          "mp_cost": 5,
+          "cooldown": 2,
+          "element": "light",
+          "approved": true,
+          "desc": "Hapus semua debuff & racun dari seluruh party!"
+        }
+      ],
+      "nama": "Acolyte",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 4,
+        "mp": 12,
+        "sp": 0,
+        "ac": 0
+      },
+      "deskripsi": "Penyembuh & pendukung setia party."
+    },
+    "cls_mxlcbq4k_z7ric": {
+      "id": "cls_mxlcbq4k_z7ric",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Sanctuary Regen",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "all_allies",
+          "formula": "2d6+3",
+          "mp_cost": 8,
+          "cooldown": 3,
+          "element": "light",
+          "effectType": "hot",
+          "effectRounds": 3,
+          "effectFormula": "2d6+3",
+          "approved": true,
+          "desc": "Party HoT: seluruh party pulih HP tiap giliran selama 3 ronde!"
+        },
+        {
+          "nama": "Soul Equalize",
+          "cat": "active",
+          "action": "hp_equalize",
+          "targetScope": "all_allies",
+          "formula": "1",
+          "mp_cost": 8,
+          "cooldown": 4,
+          "element": "light",
+          "approved": true,
+          "desc": "Ratakan persentase HP seluruh party (+10% bonus heal) untuk menyelamatkan kawan sekarat!"
+        }
+      ],
+      "nama": "High Priest",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_uxgnn",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 14,
+        "mp": 28,
+        "sp": 0,
+        "ac": 1
+      },
+      "deskripsi": "Imam agung pemulih & pelindung suci."
+    },
+    "cls_mxlcbq4k_b9lff": {
+      "id": "cls_mxlcbq4k_b9lff",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Spirit Link",
+          "cat": "active",
+          "action": "heal",
+          "targetScope": "all_allies",
+          "formula": "1d8+2",
+          "mp_cost": 4,
+          "cooldown": 1,
+          "element": "light",
+          "approved": true,
+          "desc": "Pulihkan HP diri sendiri & seluruh summon."
+        }
+      ],
+      "nama": "Summoner",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 4,
+        "mp": 14,
+        "sp": 4,
+        "ac": 0
+      },
+      "deskripsi": "Pemanggil roh & makhluk pendamping untuk bertarung di sisinya.",
+      "companions": [
+        {
+          "id": "cmp_ifrit",
+          "name": "Ifrit Spirit",
+          "hp_max": 28,
+          "ac": 13,
+          "element": "fire",
+          "mp_cost": 5,
+          "sp_cost": 0,
+          "duration": 4,
+          "color": "#fb923c",
+          "approved": true,
+          "desc": "Roh api pembara (4 ronde).",
+          "skills": [
+            {
+              "id": "csk_ifrit_1",
+              "nama": "Ember Claw",
+              "action": "damage",
+              "targetScope": "single",
+              "formula": "1d8+3",
+              "element": "fire",
+              "effectType": "dot",
+              "effectFormula": "1d4",
+              "effectRounds": 2
+            },
+            {
+              "id": "csk_ifrit_2",
+              "nama": "Flame Nova",
+              "action": "damage",
+              "targetScope": "all_enemies",
+              "formula": "1d6+2",
+              "element": "fire",
+              "cooldown": 2
+            }
+          ]
+        }
+      ]
+    },
+    "cls_mxlcbq4k_kgjfh": {
+      "id": "cls_mxlcbq4k_kgjfh",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Pack Frenzy",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "all_allies",
+          "formula": "25",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "",
+          "effectType": "atk_up",
+          "effectFormula": "25",
+          "effectRounds": 2,
+          "approved": true,
+          "desc": "Tingkatkan ATK party & summon +25% (2 ronde)."
+        }
+      ],
+      "nama": "Beastmaster",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_b9lff",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 18,
+        "mp": 12,
+        "sp": 12,
+        "ac": 1
+      },
+      "deskripsi": "Pawang binatang mistis dengan companion setia permanen.",
+      "companions": [
+        {
+          "id": "cmp_fenrir",
+          "name": "Frost Fenrir",
+          "hp_max": 45,
+          "ac": 14,
+          "element": "ice",
+          "mp_cost": 4,
+          "sp_cost": 2,
+          "duration": 0,
+          "color": "#38bdf8",
+          "approved": true,
+          "desc": "Serigala es permanen pelindung party.",
+          "skills": [
+            {
+              "id": "csk_fenrir_1",
+              "nama": "Frost Fang",
+              "action": "damage",
+              "targetScope": "single",
+              "formula": "2d6+3",
+              "element": "ice"
+            },
+            {
+              "id": "csk_fenrir_2",
+              "nama": "Guardian Taunt",
+              "action": "buff",
+              "targetScope": "single",
+              "formula": "1",
+              "element": "ice",
+              "effectType": "taunt",
+              "effectFormula": "1",
+              "effectRounds": 2
+            }
+          ]
+        }
+      ]
+    },
+    "cls_mxlcbq4k_efgav": {
+      "id": "cls_mxlcbq4k_efgav",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Astral Aegis",
+          "cat": "active",
+          "action": "shield",
+          "targetScope": "all_allies",
+          "formula": "2d6+4",
+          "mp_cost": 6,
+          "cooldown": 3,
+          "element": "light",
+          "approved": true,
+          "desc": "Beri Shield ke party & summon."
+        }
+      ],
+      "nama": "Astral Conjurer",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_b9lff",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 10,
+        "mp": 30,
+        "sp": 4,
+        "ac": 1
+      },
+      "deskripsi": "Pemanggil entitas astral & pelindung cahaya tingkat tinggi.",
+      "companions": [
+        {
+          "id": "cmp_seraph",
+          "name": "Astral Seraph",
+          "hp_max": 36,
+          "ac": 15,
+          "element": "light",
+          "mp_cost": 7,
+          "sp_cost": 0,
+          "duration": 4,
+          "color": "#fde047",
+          "approved": true,
+          "desc": "Malaikat astral penyembuh & pelindung (4 ronde).",
+          "skills": [
+            {
+              "id": "csk_seraph_1",
+              "nama": "Halo Regen",
+              "action": "buff",
+              "targetScope": "all_allies",
+              "formula": "1d6+2",
+              "element": "light",
+              "effectType": "hot",
+              "effectFormula": "1d6+2",
+              "effectRounds": 2
+            },
+            {
+              "id": "csk_seraph_2",
+              "nama": "Starlight Beam",
+              "action": "damage",
+              "targetScope": "single",
+              "formula": "2d8+3",
+              "element": "light"
+            }
+          ]
+        }
+      ]
+    },
+    "cls_mxlcbq4k_5p6r5": {
+      "id": "cls_mxlcbq4k_5p6r5",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Piercing Thrust",
+          "cat": "active",
+          "action": "pierce_strike",
+          "targetScope": "single",
+          "formula": "2d8+3",
+          "sp_cost": 4,
+          "cooldown": 2,
+          "element": "",
+          "approved": true,
+          "desc": "Tusukan pasti kena yang menembus Evade, Invincible, Shield & DEF!"
+        },
+        {
+          "nama": "Protection of Wind",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "single",
+          "formula": "1d6",
+          "sp_cost": 3,
+          "cooldown": 3,
+          "element": "wind",
+          "effectType": "evade",
+          "effectRounds": 2,
+          "effectFormula": "1d6",
+          "approved": true,
+          "desc": "Hindari serangan berikutnya (0 DMG) dengan hembusan angin!"
+        },
+        {
+          "nama": "Magic Resistance",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "magic_resist",
+          "passiveVal": 20,
+          "formula": "20",
+          "approved": true,
+          "desc": "★ Passive Kelas: -20% damage elemen/sihir & 35% kebal debuff!"
+        }
+      ],
+      "nama": "Lancer",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 10,
+        "mp": 4,
+        "sp": 10,
+        "ac": 1
+      },
+      "deskripsi": "Ahli tombak gesit — unggul menembus pertahanan/Evade & bertahan hidup dengan Guts."
+    },
+    "cls_mxlcbq4k_wgumy": {
+      "id": "cls_mxlcbq4k_wgumy",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Spear of Destiny",
+          "cat": "ultimate",
+          "action": "pierce_strike",
+          "targetScope": "all_enemies",
+          "formula": "3d8+5",
+          "sp_cost": 7,
+          "cooldown": 3,
+          "element": "light",
+          "approved": true,
+          "desc": "Hujan tombak cahaya AoE menembus Invincible, Evade & DEF!"
+        },
+        {
+          "nama": "Divinity",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "divinity",
+          "passiveVal": 6,
+          "formula": "6",
+          "approved": true,
+          "desc": "★ Passive Kelas: +6 Flat True Damage tembus DEF di setiap serangan!"
+        }
+      ],
+      "nama": "Valkyrie Lancer",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_5p6r5",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 22,
+        "mp": 12,
+        "sp": 14,
+        "ac": 2
+      },
+      "deskripsi": "Ksatria tombak surgawi dengan Divinity & hujan tombak menembus perisai."
+    },
+    "cls_mxlcbq4k_oheqz": {
+      "id": "cls_mxlcbq4k_oheqz",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Chariot Blitz",
+          "cat": "active",
+          "action": "damage",
+          "targetScope": "all_enemies",
+          "formula": "2d6+3",
+          "sp_cost": 4,
+          "cooldown": 2,
+          "element": "wind",
+          "approved": true,
+          "desc": "Tabrakan kereta perang AoE berkecepatan tinggi!"
+        },
+        {
+          "nama": "Vanguard Surge",
+          "cat": "active",
+          "action": "charge_limit",
+          "targetScope": "single",
+          "formula": "8",
+          "mp_cost": 2,
+          "cooldown": 3,
+          "element": "",
+          "approved": true,
+          "desc": "Pulihkan +8 MP & +8 SP secara instan!"
+        },
+        {
+          "nama": "Riding Mastery",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "riding",
+          "passiveVal": 15,
+          "formula": "15",
+          "approved": true,
+          "desc": "★ Passive Kelas: +4 Initiative awal battle & +15% Peluang Crit!"
+        }
+      ],
+      "nama": "Rider",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 8,
+        "mp": 8,
+        "sp": 10,
+        "ac": 1
+      },
+      "deskripsi": "Penunggang cepat — unggul di Initiative tinggi, Crit beruntun & mobilitas party."
+    },
+    "cls_mxlcbq4k_v6zcw": {
+      "id": "cls_mxlcbq4k_v6zcw",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Tactical Order",
+          "cat": "active",
+          "action": "charge_limit",
+          "targetScope": "all_allies",
+          "formula": "6",
+          "mp_cost": 5,
+          "cooldown": 4,
+          "element": "light",
+          "effectType": "atk_up",
+          "effectRounds": 2,
+          "effectFormula": "25",
+          "approved": true,
+          "desc": "+6 MP/SP & +25% ATK untuk seluruh party!"
+        },
+        {
+          "nama": "Hero Creation",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "single",
+          "formula": "40",
+          "mp_cost": 6,
+          "cooldown": 3,
+          "element": "fire",
+          "effectType": "crit_up",
+          "effectRounds": 2,
+          "effectFormula": "40",
+          "approved": true,
+          "desc": "+40% Crit Rate & +50% Crit Damage selama 2 ronde!"
+        }
+      ],
+      "nama": "Chariot Sovereign",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_oheqz",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 20,
+        "mp": 18,
+        "sp": 14,
+        "ac": 2
+      },
+      "deskripsi": "Raja penunggang dengan serbuan Crit massal & komando pengisi energi seluruh party."
+    },
+    "cls_mxlcbq4k_xb7yd": {
+      "id": "cls_mxlcbq4k_xb7yd",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Frenzied Smash",
+          "cat": "active",
+          "action": "damage",
+          "targetScope": "single",
+          "formula": "2d10+4",
+          "sp_cost": 4,
+          "cooldown": 1,
+          "element": "",
+          "approved": true,
+          "desc": "Hantaman buas berdaya hancur ekstrem!"
+        },
+        {
+          "nama": "Madness Enhancement",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "madness",
+          "passiveVal": 25,
+          "formula": "25",
+          "approved": true,
+          "desc": "★ Passive Kelas: +25% semua damage serangan (+10% damage diterima)!"
+        },
+        {
+          "nama": "Battle Continuation",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "guts",
+          "passiveVal": 1,
+          "formula": "1",
+          "approved": true,
+          "desc": "★ Passive Kelas: 1× per battle selamat dari serangan fatal dengan 1 HP!"
+        }
+      ],
+      "nama": "Berserker",
+      "tier": 1,
+      "parent_id": "",
+      "lv_req": 0,
+      "exp_req": 0,
+      "bonus": {
+        "hp": 16,
+        "mp": 0,
+        "sp": 12,
+        "ac": 0
+      },
+      "deskripsi": "Petarung amuk risiko tinggi — damage brutal ke segala musuh & tahan mati 1× (Guts)."
+    },
+    "cls_mxlcbq4k_1c873": {
+      "id": "cls_mxlcbq4k_1c873",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Cataclysmic Cleave",
+          "cat": "ultimate",
+          "action": "damage",
+          "targetScope": "all_enemies",
+          "formula": "4d8+6",
+          "sp_cost": 8,
+          "cooldown": 3,
+          "element": "fire",
+          "approved": true,
+          "desc": "Tebasan amuk AoE menghancurkan barisan musuh!"
+        },
+        {
+          "nama": "Last Stand",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "berserk",
+          "passiveVal": 35,
+          "formula": "35",
+          "approved": true,
+          "desc": "★ Passive Kelas: +35% damage ekstra saat HP di bawah 40%!"
+        }
+      ],
+      "nama": "Chaos Ravager",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_xb7yd",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 32,
+        "mp": 4,
+        "sp": 16,
+        "ac": 0
+      },
+      "deskripsi": "Amukan mutlak — makin sekarat makin ganas (Last Stand + Madness Enhancement)."
+    },
+    "cls_mxlcbq4k_6yks2": {
+      "id": "cls_mxlcbq4k_6yks2",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "True Judgment",
+          "cat": "active",
+          "action": "np_drain",
+          "targetScope": "single",
+          "formula": "8",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "light",
+          "effectType": "stun",
+          "effectRounds": 1,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Kuras −8 MP/SP musuh & tambah +1 CD musuh + Stun 1 ronde!"
+        },
+        {
+          "nama": "Solemn Aegis",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "all_allies",
+          "formula": "1",
+          "mp_cost": 9,
+          "cooldown": 5,
+          "element": "light",
+          "effectType": "solemn_def",
+          "effectRounds": 2,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Pertahanan mutlak seluruh party (menahan bahkan Pierce Invuln)!"
+        },
+        {
+          "nama": "Iron Bastion",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "iron_bastion",
+          "passiveVal": 25,
+          "formula": "25",
+          "approved": true,
+          "desc": "★ Passive Kelas: -25% SEMUA damage yang diterima secara permanen!"
+        }
+      ],
+      "nama": "Sovereign Ruler",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_uxgnn",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 28,
+        "mp": 24,
+        "sp": 8,
+        "ac": 2
+      },
+      "deskripsi": "Hakim agung super-tanky — kurangi 25% semua damage masuk, kuras energi musuh & kebal sihir."
+    },
+    "cls_mxlcbq4l_3jzn9": {
+      "id": "cls_mxlcbq4l_3jzn9",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Oblivion Retribution",
+          "cat": "active",
+          "action": "blood_sacrifice",
+          "targetScope": "single",
+          "formula": "3d8+5",
+          "mp_cost": 5,
+          "cooldown": 2,
+          "element": "dark",
+          "effectType": "buff_block",
+          "effectRounds": 3,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Korban HP demi ×1.8 DMG + segel Buff Block musuh 3 ronde!"
+        },
+        {
+          "nama": "Oblivion Vengeance",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "oblivion_gauge",
+          "passiveVal": 3,
+          "formula": "3",
+          "approved": true,
+          "desc": "★ Passive Kelas: +3 MP/SP tiap awal giliran & +20% ATK (1 ronde) tiap kali menerima serangan!"
+        }
+      ],
+      "nama": "Avenger",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_4jev8",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 16,
+        "mp": 20,
+        "sp": 12,
+        "ac": 1
+      },
+      "deskripsi": "Roh pembalasan — energi terisi otomatis tiap giliran, makin ganas saat dipukul & blokir Buff musuh!"
+    },
+    "cls_mxlcbq4l_udlq0": {
+      "id": "cls_mxlcbq4l_udlq0",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Lord Bulwark Wall",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "all_allies",
+          "formula": "10",
+          "mp_cost": 6,
+          "cooldown": 3,
+          "element": "earth",
+          "effectType": "dmg_cut",
+          "effectRounds": 3,
+          "effectFormula": "10",
+          "approved": true,
+          "desc": "Kurangi −10 damage flat dari setiap serangan ke seluruh party (3 ronde)!"
+        },
+        {
+          "nama": "Shielder Aegis",
+          "cat": "active",
+          "action": "charge_limit",
+          "targetScope": "single",
+          "formula": "8",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "light",
+          "effectType": "invuln",
+          "effectRounds": 1,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Beri +8 MP/SP & Invincible 1 ronde ke 1 kawan!"
+        },
+        {
+          "nama": "Iron Bastion",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "iron_bastion",
+          "passiveVal": 20,
+          "formula": "20",
+          "approved": true,
+          "desc": "★ Passive Kelas: -20% semua damage masuk secara permanen!"
+        }
+      ],
+      "nama": "Aegis Shielder",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4j_wi62m",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 34,
+        "mp": 16,
+        "sp": 10,
+        "ac": 3
+      },
+      "deskripsi": "Pelindung murni garis depan: Damage Cut party, Invincible target & suplai energi!"
+    },
+    "cls_mxlcbq4l_hz1bq": {
+      "id": "cls_mxlcbq4l_hz1bq",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Hawkeye Pierce",
+          "cat": "active",
+          "action": "pierce_strike",
+          "targetScope": "single",
+          "formula": "3d8+4",
+          "sp_cost": 5,
+          "cooldown": 2,
+          "element": "wind",
+          "approved": true,
+          "desc": "Tembakan menembus Evade, Invincible & DEF!"
+        },
+        {
+          "nama": "True Sight",
+          "cat": "active",
+          "action": "buff",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 4,
+          "cooldown": 3,
+          "element": "",
+          "effectType": "pierce",
+          "effectRounds": 3,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Semua serangan menembus Evade & Invincible selama 3 ronde!"
+        },
+        {
+          "nama": "Independent Action",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "independent_action",
+          "passiveVal": 35,
+          "formula": "35",
+          "approved": true,
+          "desc": "★ Passive Kelas: +35% Critical Damage permanen!"
+        }
+      ],
+      "nama": "Grand Archer",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_4jev8",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 16,
+        "mp": 14,
+        "sp": 16,
+        "ac": 2
+      },
+      "deskripsi": "Pemanah agung — spesialis Crit Damage ekstrem & tembakan menembus pertahanan."
+    },
+    "cls_mxlcbq4l_0rmqb": {
+      "id": "cls_mxlcbq4l_0rmqb",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Cosmic Terror",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "all_enemies",
+          "formula": "50",
+          "mp_cost": 7,
+          "cooldown": 3,
+          "element": "dark",
+          "effectType": "terror",
+          "effectRounds": 3,
+          "effectFormula": "50",
+          "approved": true,
+          "desc": "Teror kosmik: musuh punya 50% peluang lumpuh otomatis di tiap gilirannya!"
+        },
+        {
+          "nama": "Starlight Piercer",
+          "cat": "active",
+          "action": "pierce_strike",
+          "targetScope": "single",
+          "formula": "3d8+5",
+          "mp_cost": 8,
+          "cooldown": 3,
+          "element": "dark",
+          "approved": true,
+          "desc": "Sinar bintang luar angkasa menembus semua perisai & Invincible!"
+        },
+        {
+          "nama": "Existence Outside Domain",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "outside_domain",
+          "passiveVal": 15,
+          "formula": "15",
+          "approved": true,
+          "desc": "★ Passive Kelas: +15% Crit DMG & otomatis ganggu 1 musuh acak (DEF↓) tiap giliran!"
+        },
+        {
+          "nama": "Divinity",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "divinity",
+          "passiveVal": 6,
+          "formula": "6",
+          "approved": true,
+          "desc": "★ Passive Kelas: +6 True Damage tembus DEF di setiap serangan!"
+        }
+      ],
+      "nama": "Eldritch Foreigner",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_ma30t",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 18,
+        "mp": 34,
+        "sp": 6,
+        "ac": 1
+      },
+      "deskripsi": "Utusan dimensi luar — menyebarkan Terror (Stun acak tiap giliran) & Divinity True Damage."
+    },
+    "cls_mxlcbq4l_xgzgn": {
+      "id": "cls_mxlcbq4l_xgzgn",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Heroic Overdrive",
+          "cat": "active",
+          "action": "overdrive",
+          "targetScope": "single",
+          "formula": "10",
+          "mp_cost": 7,
+          "cooldown": 4,
+          "element": "light",
+          "effectType": "crit_up",
+          "effectRounds": 2,
+          "effectFormula": "40",
+          "approved": true,
+          "desc": "+10 MP/SP, Crit Mastery (+40% Crit / +50% Crit DMG) & −1 semua CD kawan!"
+        },
+        {
+          "nama": "Seal of Denial",
+          "cat": "active",
+          "action": "debuff",
+          "targetScope": "single",
+          "formula": "1",
+          "mp_cost": 5,
+          "cooldown": 3,
+          "element": "dark",
+          "effectType": "buff_block",
+          "effectRounds": 3,
+          "effectFormula": "1",
+          "approved": true,
+          "desc": "Blokir musuh agar gagal memasang Buff/Shield baru selama 3 ronde!"
+        },
+        {
+          "nama": "Mana Mastery",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "mp_saver",
+          "passiveVal": 30,
+          "formula": "30",
+          "approved": true,
+          "desc": "★ Passive Kelas: hemat 30% biaya MP & SP!"
+        }
+      ],
+      "nama": "Grand Tactician",
+      "tier": 2,
+      "parent_id": "cls_mxlcbq4k_rhopz",
+      "lv_req": 5,
+      "exp_req": 400,
+      "bonus": {
+        "hp": 14,
+        "mp": 32,
+        "sp": 8,
+        "ac": 1
+      },
+      "deskripsi": "Ahli strategi pendukung tertinggi — mengisi MP/SP, kurangi CD, Crit↑ & Buff Block."
+    },
+    "cls_mxlcbq4l_zhev8": {
+      "id": "cls_mxlcbq4l_zhev8",
+      "auto_unlock": true,
+      "skills": [
+        {
+          "nama": "Evening Bell",
+          "cat": "ultimate",
+          "action": "execution",
+          "targetScope": "single",
+          "formula": "4d8+6",
+          "sp_cost": 7,
+          "cooldown": 3,
+          "element": "dark",
+          "approved": true,
+          "desc": "Eksekusi maut: ×2.5 DMG ke HP <35% + bonus MP, SP & −1 CD bila Kill!"
+        },
+        {
+          "nama": "Presence Concealment",
+          "cat": "passive",
+          "action": "passive",
+          "passiveType": "presence_conceal",
+          "passiveVal": 18,
+          "formula": "18",
+          "approved": true,
+          "desc": "★ Passive Kelas: mulai battle dengan 1× Phantom Decoy (Evade) & +18% Crit!"
+        }
+      ],
+      "nama": "Grand Assassin",
+      "tier": 3,
+      "parent_id": "cls_mxlcbq4k_kg8e3",
+      "lv_req": 10,
+      "exp_req": 1200,
+      "bonus": {
+        "hp": 24,
+        "mp": 14,
+        "sp": 24,
+        "ac": 3
+      },
+      "deskripsi": "Pembunuh bayangan tertinggi — Presence Concealment (Start Evade) & Eksekusi maut!"
+    }
+  },
+  "maps": {
+    "main": {
+      "id": "main",
+      "name": "Peta Utama",
+      "imageUrl": "",
+      "gridCols": 20,
+      "gridFt": 5,
+      "gridVisible": true,
+      "snap": true,
+      "fogEnabled": false,
+      "torchEnabled": true,
+      "torchRadius": 2,
+      "fogRevealed": {},
+      "tokens": {
+        "tok_kurobane": {
+          "id": "tok_kurobane",
+          "label": "Kurobane",
+          "type": "ally",
+          "x": 24,
+          "y": 44,
+          "color": "#f59e0b",
+          "size": 1,
+          "layer": "tokens",
+          "ownerId": "p_kurobane",
+          "speed": 30
+        },
+        "tok_lyra": {
+          "id": "tok_lyra",
+          "label": "Lyra",
+          "type": "ally",
+          "x": 24,
+          "y": 66,
+          "color": "#38bdf8",
+          "size": 1,
+          "layer": "tokens",
+          "ownerId": "p_lyra",
+          "speed": 30
+        },
+        "tok_frost": {
+          "id": "tok_frost",
+          "label": "Frost Sentinel",
+          "type": "enemy",
+          "x": 60,
+          "y": 34,
+          "color": "#38bdf8",
+          "size": 1,
+          "layer": "tokens",
+          "speed": 30
+        },
+        "tok_ignis": {
+          "id": "tok_ignis",
+          "label": "Ignis, Ash Warden",
+          "type": "enemy",
+          "x": 75,
+          "y": 52,
+          "color": "#ef4444",
+          "size": 1.5,
+          "layer": "tokens",
+          "speed": 30
+        },
+        "tok_shaman": {
+          "id": "tok_shaman",
+          "label": "Venom Goblin Shaman",
+          "type": "enemy",
+          "x": 60,
+          "y": 72,
+          "color": "#22c55e",
+          "size": 1,
+          "layer": "tokens",
+          "speed": 30
+        }
+      },
+      "hazards": {
+        "hz_water": {
+          "id": "hz_water",
+          "kind": "water",
+          "x": 48,
+          "y": 68,
+          "radiusFt": 15
+        },
+        "hz_fire": {
+          "id": "hz_fire",
+          "kind": "fire",
+          "x": 72,
+          "y": 36,
+          "radiusFt": 15
+        }
+      },
+      "triggers": {
+        "trg_chest": {
+          "id": "trg_chest",
+          "kind": "chest",
+          "label": "Peti Kuno",
+          "x": 38,
+          "y": 24,
+          "hidden": false,
+          "triggered": false,
+          "gold": 45,
+          "note": "Peti peninggalan penjaga lama."
+        },
+        "trg_trap": {
+          "id": "trg_trap",
+          "kind": "trap",
+          "label": "Jebakan Lava",
+          "x": 52,
+          "y": 50,
+          "hidden": true,
+          "triggered": false,
+          "formula": "2d6",
+          "note": "Lantai retak menyemburkan bara!"
+        }
+      },
+      "aoeZone": null
+    },
+    "arena2": {
+      "id": "arena2",
+      "name": "Menara Waktu (Peta 2)",
+      "imageUrl": "",
+      "gridCols": 20,
+      "gridFt": 5,
+      "gridVisible": true,
+      "snap": true,
+      "fogEnabled": false,
+      "torchEnabled": true,
+      "torchRadius": 2,
+      "fogRevealed": {},
+      "tokens": {},
+      "hazards": {},
+      "triggers": {},
+      "aoeZone": null
+    }
+  },
+  "activeMapId": "main",
+  "battle": {
+    "mode": "rpg",
+    "autoNext": false,
+    "autoEnemy": false,
+    "round": 1,
+    "activeId": "bt_kurobane",
+    "combo": {
+      "n": 0,
+      "side": ""
+    },
+    "entries": {
+      "bt_kurobane": {
+        "id": "bt_kurobane",
+        "name": "Kurobane",
+        "type": "pc",
+        "refType": "player",
+        "refId": "p_kurobane",
+        "roll": 20,
+        "initiative": 2,
+        "hp_max": 77,
+        "hp_current": 65,
+        "shield": 0,
+        "mp_max": 51,
+        "mp_current": 51,
+        "sp_max": 34,
+        "sp_current": 34,
+        "ac": 16,
+        "element": "fire",
+        "aura": "",
+        "gauge": 60,
+        "conditions": [],
+        "effects": [],
+        "cooldowns": {},
+        "portrait": ""
+      },
+      "bt_lyra": {
+        "id": "bt_lyra",
+        "name": "Lyra",
+        "type": "pc",
+        "refType": "player",
+        "refId": "p_lyra",
+        "roll": 17,
+        "initiative": 2,
+        "hp_max": 43,
+        "hp_current": 43,
+        "shield": 0,
+        "mp_max": 61,
+        "mp_current": 61,
+        "sp_max": 15,
+        "sp_current": 15,
+        "ac": 15,
+        "element": "ice",
+        "aura": "",
+        "gauge": 60,
+        "conditions": [],
+        "effects": [],
+        "cooldowns": {},
+        "portrait": ""
+      },
+      "bt_frost": {
+        "id": "bt_frost",
+        "name": "Frost Sentinel",
+        "type": "enemy",
+        "refType": "npc",
+        "refId": "npc_frost",
+        "roll": 15,
+        "initiative": 1,
+        "hp_max": 55,
+        "hp_current": 55,
+        "shield": 15,
+        "mp_max": 20,
+        "mp_current": 20,
+        "sp_max": 15,
+        "sp_current": 15,
+        "ac": 13,
+        "element": "ice",
+        "aura": "ice",
+        "gauge": 0,
+        "conditions": [],
+        "effects": [],
+        "cooldowns": {},
+        "portrait": ""
+      },
+      "bt_ignis": {
+        "id": "bt_ignis",
+        "name": "Ignis, Ash Warden",
+        "type": "enemy",
+        "refType": "npc",
+        "refId": "npc_ignis",
+        "roll": 12,
+        "initiative": 2,
+        "hp_max": 120,
+        "hp_current": 120,
+        "shield": 25,
+        "mp_max": 30,
+        "mp_current": 30,
+        "sp_max": 20,
+        "sp_current": 20,
+        "ac": 14,
+        "element": "fire",
+        "aura": "",
+        "gauge": 20,
+        "conditions": [],
+        "effects": [
+          {
+            "id": "ef_boss_def",
+            "name": "Ash Armor",
+            "kind": "buff",
+            "effectType": "def_up",
+            "formula": "2",
+            "rounds": 3,
+            "icon": "🛡"
+          }
+        ],
+        "cooldowns": {},
+        "portrait": ""
+      },
+      "bt_shaman": {
+        "id": "bt_shaman",
+        "name": "Venom Goblin Shaman",
+        "type": "enemy",
+        "refType": "npc",
+        "refId": "npc_shaman",
+        "roll": 9,
+        "initiative": 1,
+        "hp_max": 40,
+        "hp_current": 40,
+        "shield": 0,
+        "mp_max": 20,
+        "mp_current": 20,
+        "sp_max": 15,
+        "sp_current": 15,
+        "ac": 12,
+        "element": "water",
+        "aura": "water",
+        "gauge": 0,
+        "conditions": [],
+        "effects": [],
+        "cooldowns": {},
+        "portrait": ""
+      }
+    },
+    "mvp": {}
+  },
+  "bossBar": {
+    "visible": true,
+    "entryId": "bt_ignis",
+    "title": "Ignis, Ash Warden",
+    "subtitle": "Penjaga Kawah Bara — Fase 1 (Coba Incar Sayap / Shield Breaker!)",
+    "phase": 1,
+    "maxPhase": 2,
+    "color": "crimson",
+    "hp_current": 120,
+    "hp_max": 120,
+    "parts": [
+      {
+        "id": "bpt_wing",
+        "name": "Sayap Bara",
+        "hp_max": 35,
+        "hp_current": 35,
+        "broken": false,
+        "debuffType": "atk_down",
+        "dropItem": "Dragon Wing"
+      },
+      {
+        "id": "bpt_shell",
+        "name": "Cangkang Obsidian",
+        "hp_max": 30,
+        "hp_current": 30,
+        "broken": false,
+        "debuffType": "def_down",
+        "dropItem": "Obsidian Core"
+      }
+    ]
+  },
+  "activeCheck": null,
+  "atmosphere": {
+    "weather": "none",
+    "intensity": 60,
+    "tint": "none"
+  },
+  "ambience": {
+    "layers": {
+      "rain": 0,
+      "fire": 0,
+      "wind": 0,
+      "cave": 0,
+      "tavern": 0
+    },
+    "master": 0.7
+  },
+  "bgm": {
+    "track": "none",
+    "volume": 0.45,
+    "customUrl": "",
+    "youtubeId": "",
+    "label": ""
+  },
+  "customBgm": [],
+  "timer": null,
+  "turnTimerSec": 0,
+  "poll": null,
+  "activeChest": null,
+  "activeLockpick": null,
+  "story": {
+    "scene": {
+      "active": false,
+      "title": "",
+      "desc": "",
+      "imageUrl": ""
+    },
+    "dialogue": {
+      "active": false,
+      "npcName": "",
+      "portrait": "",
+      "text": ""
+    },
+    "quests": {
+      "q_demo": {
+        "id": "q_demo",
+        "title": "Kalahkan Ignis, Ash Warden",
+        "desc": "Gunakan Shield Breaker untuk menghancurkan perisai Boss, lalu kombo elemen Es/Air dengan Muramasa!",
+        "status": "aktif"
+      }
+    },
+    "handouts": []
+  },
+  "shop": {
+    "items": {
+      "sh_hp": {
+        "id": "sh_hp",
+        "name": "Potion of Healing",
+        "price": 35,
+        "type": "heal",
+        "formula": "2d6+4",
+        "desc": "Pulihkan HP instan."
+      },
+      "sh_mp": {
+        "id": "sh_mp",
+        "name": "Aether Mana Elixir",
+        "price": 45,
+        "type": "mana_regen",
+        "formula": "2d6+4",
+        "desc": "Pulihkan MP di battle."
+      },
+      "sh_cure": {
+        "id": "sh_cure",
+        "name": "Antidote Herb",
+        "price": 25,
+        "type": "cure",
+        "formula": "",
+        "desc": "Hapus semua debuff & racun."
+      },
+      "sh_bomb": {
+        "id": "sh_bomb",
+        "name": "Alchemist Fire Bomb",
+        "price": 50,
+        "type": "damage",
+        "formula": "2d8",
+        "desc": "Lempar bom api ke musuh."
+      }
+    }
+  },
+  "stash": {
+    "gold": 260,
+    "items": {}
+  },
+  "crafting": {
+    "recipes": {
+      "rec_hi_pot": {
+        "id": "rec_hi_pot",
+        "name": "Greater Healing Potion",
+        "gold": 10,
+        "ingredients": [
+          {
+            "name": "Healing Herb",
+            "qty": 2
+          }
+        ],
+        "output": {
+          "name": "Greater Healing Potion",
+          "type": "heal",
+          "formula": "3d6+6",
+          "qty": 1,
+          "desc": "Ramuan penyembuh tingkat tinggi."
+        }
+      },
+      "rec_frost_bomb": {
+        "id": "rec_frost_bomb",
+        "name": "Frost Nova Bomb",
+        "gold": 15,
+        "ingredients": [
+          {
+            "name": "Frost Shard",
+            "qty": 2
+          }
+        ],
+        "output": {
+          "name": "Frost Nova Bomb",
+          "type": "damage",
+          "formula": "3d6+3",
+          "element": "ice",
+          "qty": 1,
+          "desc": "Bom kristal es pembuat reaksi Freeze/Melt."
+        }
+      },
+      "rec_fury_elx": {
+        "id": "rec_fury_elx",
+        "name": "Elixir of Fury (ATK↑)",
+        "gold": 20,
+        "ingredients": [
+          {
+            "name": "Ember Core",
+            "qty": 1
+          },
+          {
+            "name": "Healing Herb",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "name": "Elixir of Fury",
+          "type": "buff",
+          "formula": "30",
+          "effectType": "atk_up",
+          "effectRounds": 3,
+          "qty": 1,
+          "desc": "Buff +30% ATK selama 3 ronde!"
+        }
+      },
+      "rec_aegis_scr": {
+        "id": "rec_aegis_scr",
+        "name": "Aegis Shield Scroll",
+        "gold": 20,
+        "ingredients": [
+          {
+            "name": "Frost Shard",
+            "qty": 1
+          },
+          {
+            "name": "Ember Core",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "name": "Aegis Shield Scroll",
+          "type": "buff",
+          "formula": "1d8+4",
+          "effectType": "hot",
+          "effectRounds": 3,
+          "qty": 1,
+          "desc": "Gulungan sihir Regen HP tiap giliran (3 ronde)."
+        }
+      }
+    }
+  },
+  "world": {
+    "npcs": {
+      "wnpc_kenji": {
+        "id": "wnpc_kenji",
+        "name": "Master Kenji",
+        "role": "Pandai Besi Legendaris",
+        "faction": "Guild Tempa",
+        "rep": 45,
+        "notes": "Sangat menghormati Kurobane — ahli menempa katana."
+      },
+      "wnpc_vance": {
+        "id": "wnpc_vance",
+        "name": "Captain Vance",
+        "role": "Komandan Gerbang Kota",
+        "faction": "Kerajaan Aetheria",
+        "rep": 15,
+        "notes": "Meminta bantuan party mengusir Ignis dari kawah utara."
+      },
+      "wnpc_malakor": {
+        "id": "wnpc_malakor",
+        "name": "Lord Malakor",
+        "role": "Pemimpin Kultus Bara",
+        "faction": "Kultus Api",
+        "rep": -60,
+        "notes": "Dalang di balik kebangkitan Ignis, Ash Warden!"
+      }
+    }
+  },
+  "worldClock": {
+    "day": 3,
+    "phase": "senja",
+    "moon": "purnama",
+    "note": "Malam Bulan Purnama!"
+  },
+  "worldMap": {
+    "imageUrl": "",
+    "pins": {
+      "pin_town": {
+        "id": "pin_town",
+        "name": "Kota Aetheria",
+        "kind": "town",
+        "x": 26,
+        "y": 58,
+        "status": "aktif",
+        "mapId": "main",
+        "desc": "Ibu kota guild petualang & pusat perdagangan."
+      },
+      "pin_crater": {
+        "id": "pin_crater",
+        "name": "Kawah Bara Ignis",
+        "kind": "dungeon",
+        "x": 74,
+        "y": 34,
+        "status": "belum",
+        "mapId": "main",
+        "desc": "Sarang penjaga api kuno di puncak utara."
+      },
+      "pin_tower": {
+        "id": "pin_tower",
+        "name": "Menara Waktu",
+        "kind": "tower",
+        "x": 52,
+        "y": 22,
+        "status": "belum",
+        "mapId": "arena2",
+        "desc": "Menara kuno tempat para Chronomancer bersemayam."
+      }
+    }
+  },
+  "partyJournal": [
+    {
+      "id": "jrn_1",
+      "author": "DM",
+      "title": "Kelemahan Ignis",
+      "body": "Hancurkan Cangkang Obsidian untuk menurunkan DEF Boss, lalu serang dengan kombo Es + Api (Melt)!",
+      "pinned": true,
+      "ts": 1797135919367
+    }
+  ],
+  "secretObjectives": {
+    "p_kurobane": {
+      "id": "sec_kuro",
+      "playerId": "p_kurobane",
+      "title": "Sumpah Pedang Muramasa",
+      "text": "Dapatkan material Dragon Wing dari Sayap Bara Ignis tanpa memberi tahu Lord Malakor!",
+      "reward": "+150 Gold & Gelar",
+      "ts": 1797135919367
+    }
+  },
+  "sceneMacros": [
+    {
+      "id": "mac_boss",
+      "name": "🔥 Masuk Arena Boss Ignis",
+      "mapId": "main",
+      "bgmTrack": "boss",
+      "weather": "embers",
+      "tint": "crimson",
+      "sceneTitle": "Kawah Bara Ignis",
+      "sceneDesc": "Hawa panas menyambar saat Ignis bangkit dari abu!",
+      "showBoss": true
+    },
+    {
+      "id": "mac_town",
+      "name": "🏘️ Kembali ke Tavern",
+      "mapId": "arena2",
+      "bgmTrack": "tavern",
+      "weather": "none",
+      "tint": "none",
+      "sceneTitle": "Tavern Kota Aetheria",
+      "sceneDesc": "Suasana hangat perapian & aroma sup herbal menyambut party.",
+      "showBoss": false
+    }
+  ],
+  "guildBase": {
+    "name": "Benteng Aetheria",
+    "blacksmith": 1,
+    "library": 1,
+    "clinic": 0,
+    "kitchen": 1
+  },
+  "bountyBoard": {
+    "bnt_1": {
+      "id": "bnt_1",
+      "title": "Buru Kawanan Goblin Rimba",
+      "rank": "C",
+      "gold": 90,
+      "xp": 200,
+      "desc": "Bersihkan perkemahan goblin di jalan utara.",
+      "status": "terbuka",
+      "acceptedBy": ""
+    },
+    "bnt_2": {
+      "id": "bnt_2",
+      "title": "Kawal Kafilah Rempah",
+      "rank": "B",
+      "gold": 160,
+      "xp": 350,
+      "desc": "Lindungi kereta dagang melewati Jurang Badai.",
+      "status": "terbuka",
+      "acceptedBy": ""
+    },
+    "bnt_3": {
+      "id": "bnt_3",
+      "title": "Segel Ignis, Ash Warden",
+      "rank": "S",
+      "gold": 400,
+      "xp": 900,
+      "desc": "Kalahkan penjaga kawah bara & bawa pulang intinya!",
+      "status": "diambil",
+      "acceptedBy": "Kurobane"
+    }
+  },
+  "partyFame": {
+    "fame": 30,
+    "wanted": 0,
+    "label": "Pahlawan Kota"
+  },
+  "partyVehicle": {
+    "name": "Sky Griffin",
+    "icon": "🦅",
+    "hp_max": 85,
+    "hp_current": 85,
+    "ac": 15,
+    "speed": "80 ft (Terbang)",
+    "cargo": 4,
+    "initBonus": 3,
+    "desc": "Makhluk bersayap cepat (+3 Initiative)!"
+  },
+  "bonds": {
+    "p_kurobane__p_lyra": {
+      "a": "p_kurobane",
+      "b": "p_lyra",
+      "pts": 4,
+      "lv": 2
+    }
+  },
+  "pvpMode": {
+    "active": false,
+    "snapshot": null
+  },
+  "campBuff": null,
+  "notes": "",
+  "log": [
+    {
+      "id": "log_1",
+      "ts": 1797135919367,
+      "from": "⚔ Arena Demo",
+      "type": "system",
+      "text": "Selamat datang di Sesi Demo DEMO1! Kurobane (LV 5 Fire Knight) siap bertempur melawan Ignis, Frost Sentinel, dan Venom Goblin Shaman!"
+    }
+  ]
+}
